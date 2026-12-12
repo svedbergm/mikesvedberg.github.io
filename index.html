@@ -90,7 +90,8 @@ img { animation: rise 2.2s ease 1.2s backwards, bob 5s ease-in-out 3.6s infinite
 .hero > img:not(.mini) { width: 100%; max-width: 100%; display: block; }
 .hero .mini {
   position: absolute;
-  width: 52px;
+  z-index: 5;
+  width: 70px;
   max-width: none;
   margin: 0;
   border: none;
@@ -98,9 +99,9 @@ img { animation: rise 2.2s ease 1.2s backwards, bob 5s ease-in-out 3.6s infinite
   border-radius: 0;
   animation: appear 2s ease 2.6s backwards;
 }
-.m1 { top: -16px; left: -16px; transform: rotate(-12deg); }
-.m2 { top: -10px; right: -16px; transform: rotate(10deg); }
-.m3 { bottom: -4px; right: -18px; transform: rotate(-6deg); }
+.m1 { top: -34px; left: -44px; transform: rotate(-12deg); }
+.m2 { top: -30px; right: -44px; transform: rotate(10deg); }
+.m3 { bottom: -26px; right: -46px; transform: rotate(-6deg); }
 @keyframes appear { from { opacity: 0; } to { opacity: 1; } }
 </style>
 </head>
