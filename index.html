@@ -78,9 +78,18 @@ img { animation: rise 2.2s ease 1.2s backwards, bob 5s ease-in-out 3.6s infinite
   0%, 100% { transform: translateY(0); }
   50% { transform: translateY(-10px); }
 }
+.card {
+  max-width: 520px;
+  margin: 0 auto;
+  padding: 36px 24px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 20px;
+}
 </style>
 </head>
 <body>
+<div class="card">
   <h1>Mike Svedberg</h1>
   <p>Engineering Manager, CloudOps - Lead SRE Engineer</p>
   <img src="opo.jpg" alt="Opossum Enthusiast">
@@ -94,5 +103,6 @@ img { animation: rise 2.2s ease 1.2s backwards, bob 5s ease-in-out 3.6s infinite
   <a href="https://linkedin.com/in/mike-svedberg" target="_blank">Connect on LinkedIn</a>
   <a href="mailto:michaelsvedberg@gmail.com" class="email">Email Me</a>
   <p class="footer">© 2026 Mike Svedberg</p>
+</div>
 </body>
 </html>
