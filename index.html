@@ -86,13 +86,34 @@ img { animation: rise 2.2s ease 1.2s backwards, bob 5s ease-in-out 3.6s infinite
   border: 1px solid rgba(255, 255, 255, 0.08);
   border-radius: 20px;
 }
+.hero { position: relative; width: 260px; max-width: 90%; margin: 0 auto; }
+.hero > img:not(.mini) { width: 100%; max-width: 100%; display: block; }
+.hero .mini {
+  position: absolute;
+  width: 52px;
+  max-width: none;
+  margin: 0;
+  border: none;
+  box-shadow: none;
+  border-radius: 0;
+  animation: appear 2s ease 2.6s backwards;
+}
+.m1 { top: -16px; left: -16px; transform: rotate(-12deg); }
+.m2 { top: -10px; right: -16px; transform: rotate(10deg); }
+.m3 { bottom: -4px; right: -18px; transform: rotate(-6deg); }
+@keyframes appear { from { opacity: 0; } to { opacity: 1; } }
 </style>
 </head>
 <body>
 <div class="card">
   <h1>Mike Svedberg</h1>
   <p>Engineering Manager, CloudOps - Lead SRE Engineer</p>
+  <div class="hero">
+  <img class="mini m1" src="fire1.png" alt="">
+  <img class="mini m2" src="fire2.png" alt="">
+  <img class="mini m3" src="fire3.png" alt="">
   <img src="opo.jpg" alt="Opossum Enthusiast">
+  </div>
   <p class="bio">I lead a 24/7 global SRE team at PrismHR, keeping systems running while the rest of us sleep.</p>
 <div class="chips">
   <span>24/7 Global Team</span>
