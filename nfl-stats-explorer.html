@@ -1,0 +1,680 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="dark" />
+<meta name="theme-color" content="#0a111e" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='10' fill='%23123524'/%3E%3Cellipse cx='24' cy='24' rx='16' ry='10' transform='rotate(-35 24 24)' fill='none' stroke='%23eef3fa' stroke-width='2.5'/%3E%3Cpath d='M20 28 L28 20 M21.5 24.5 L24.5 27.5 M24 22 L27 25' stroke='%23f2b544' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E" />
+<title>NFL Stats Explorer by Mike Svedberg — NFL Records, Leaders &amp; Answers (2027)</title>
+<meta name="description" content="NFL Stats Explorer by Mike Svedberg — 50 NFL questions answered simply: passing, rushing, receiving and defensive leaders, single-season records and Super Bowl history. Stats through the end of the 2025 season. Updated for 2027." />
+<meta name="robots" content="index, follow, max-snippet:-1" />
+<meta name="author" content="Mike Svedberg" />
+<link rel="author" href="https://mikesvedberg.com/" />
+<link rel="canonical" id="canonical" href="https://mikesvedberg.com/nfl-stats/" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="NFL Stats Explorer by Mike Svedberg" />
+<meta property="og:title" id="ogTitle" content="NFL Stats Explorer by Mike Svedberg — NFL Records, Leaders &amp; Answers (2027)" />
+<meta property="og:description" id="ogDesc" content="NFL Stats Explorer by Mike Svedberg — 50 NFL questions people actually search for, each answered with one clean table. Stats through the end of the 2025 season. Updated for 2027." />
+<meta property="og:url" id="ogUrl" content="https://mikesvedberg.com/nfl-stats/" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:title" id="twTitle" content="NFL Stats Explorer by Mike Svedberg — NFL Records, Leaders &amp; Answers (2027)" />
+<meta name="twitter:description" id="twDesc" content="NFL Stats Explorer by Mike Svedberg — 50 NFL questions, each answered with one clean table. Stats through the end of the 2025 season. Updated for 2027." />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://mikesvedberg.com/#mike-svedberg",
+      "name": "Mike Svedberg",
+      "url": "https://mikesvedberg.com/",
+      "sameAs": [
+        "https://mikesvedberg.com/",
+        "https://www.linkedin.com/in/mike-svedberg/"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://mikesvedberg.com/nfl-stats/#website",
+      "name": "NFL Stats Explorer by Mike Svedberg",
+      "alternateName": "NFL Stats Explorer",
+      "url": "https://mikesvedberg.com/nfl-stats/",
+      "inLanguage": "en",
+      "description": "NFL Stats Explorer by Mike Svedberg — 50 NFL questions answered simply: passing, rushing, receiving and defensive leaders, single-season records and Super Bowl history. Stats through the end of the 2025 season. Updated for 2027.",
+      "author": { "@id": "https://mikesvedberg.com/#mike-svedberg" },
+      "publisher": { "@id": "https://mikesvedberg.com/#mike-svedberg" }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://mikesvedberg.com/nfl-stats/#webpage",
+      "name": "NFL Stats Explorer by Mike Svedberg — NFL Records, Leaders & Answers (2027)",
+      "url": "https://mikesvedberg.com/nfl-stats/",
+      "inLanguage": "en",
+      "isPartOf": { "@id": "https://mikesvedberg.com/nfl-stats/#website" },
+      "author": { "@id": "https://mikesvedberg.com/#mike-svedberg" },
+      "publisher": { "@id": "https://mikesvedberg.com/#mike-svedberg" },
+      "about": { "@id": "https://mikesvedberg.com/#mike-svedberg" }
+    }
+  ]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@500;700;800;900&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0a111e; --bg2:#0e1828; --card:#121f33; --card2:#16263e;
+    --ink:#eef3fa; --muted:#9fb0c6; --faint:#6e82a0;
+    --line:#22344f; --accent:#3ecf7a; --accent-dim:#173d2a;
+    --amber:#f2b544; --red:#e4574d;
+    --radius:18px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0; background:
+      radial-gradient(900px 480px at 85% -120px, rgba(62,207,122,.14), transparent 60%),
+      radial-gradient(700px 420px at -10% 240px, rgba(242,181,68,.07), transparent 60%),
+      var(--bg);
+    color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    line-height:1.5;
+    padding-bottom:max(env(safe-area-inset-bottom,0px), var(--bottom-padding,0px));
+  }
+  button,input{font:inherit}
+  button{cursor:pointer}
+  a{color:var(--accent)}
+  .wrap{max-width:1080px;margin:0 auto;padding:18px 16px 48px}
+
+  /* ---------- brand bar ---------- */
+  .topbar{
+    position:sticky;top:0;z-index:30;
+    background:rgba(10,17,30,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .topbar-in{max-width:1080px;margin:0 auto;padding:10px 16px;display:flex;align-items:center;gap:12px}
+  .brand{display:flex;align-items:center;gap:11px;background:none;border:0;color:var(--ink);padding:4px 2px;text-align:left;min-height:44px}
+  .brand-mark{
+    flex:none;width:40px;height:40px;border-radius:12px;display:grid;place-items:center;
+    background:linear-gradient(145deg,#1d5c3a,#123524);border:1px solid rgba(62,207,122,.45);
+  }
+  .brand-mark svg{width:26px;height:26px}
+  .brand-name{font-family:"Libre Franklin",sans-serif;font-weight:900;font-size:1.02rem;line-height:1.15;letter-spacing:.01em;display:block}
+  .brand-name em{font-style:normal;color:var(--accent)}
+  .brand-sub{display:block;color:var(--faint);font-size:.76rem;font-weight:600;margin-top:1px}
+  .topbar-pill{
+    margin-left:auto;flex:none;font-family:"IBM Plex Mono",monospace;font-size:.74rem;font-weight:600;
+    color:var(--amber);border:1px solid rgba(242,181,68,.4);border-radius:999px;padding:6px 11px;white-space:nowrap;
+  }
+  @media(max-width:560px){
+    .brand-sub{display:block;font-size:.72rem;white-space:nowrap}
+    .brand-name{font-size:.94rem;white-space:nowrap}
+    .brand-mark{width:36px;height:36px;border-radius:10px}
+    .topbar-pill{font-size:.68rem;padding:5px 9px}
+    .topbar-in{gap:8px;padding:8px 14px}
+  }
+  @media(max-width:385px){.topbar-pill{display:none}}
+
+  /* ---------- hero ---------- */
+  .hero{
+    position:relative;overflow:hidden;border:1px solid var(--line);border-radius:24px;
+    padding:28px 22px 22px;margin-bottom:16px;
+    background:
+      radial-gradient(560px 300px at 92% -60px, rgba(62,207,122,.22), transparent 65%),
+      radial-gradient(420px 260px at -8% 115%, rgba(242,181,68,.12), transparent 65%),
+      linear-gradient(160deg,#13263f,#0d1929 70%);
+  }
+  .hero-art{position:absolute;right:-70px;top:-90px;width:330px;height:330px;opacity:.55;pointer-events:none}
+  @media(max-width:560px){.hero-art{width:230px;height:230px;right:-80px;top:-70px;opacity:.4}}
+  .hero-inner{position:relative}
+  .kicker{font-family:"IBM Plex Mono",monospace;font-size:.76rem;letter-spacing:.13em;color:var(--accent);text-transform:uppercase;margin:0 0 10px}
+  h1{font-family:"Libre Franklin",sans-serif;font-weight:900;font-size:clamp(2.35rem,7.5vw,4rem);line-height:1.02;margin:0 0 12px;letter-spacing:-.015em}
+  h1 .accent{color:var(--accent)}
+  .byline{display:block;margin:-4px 0 16px;color:var(--muted);font-size:1.02rem;font-weight:600;line-height:1.4}
+  .byline .byline-mark{display:inline-block;width:9px;height:9px;margin-right:10px;vertical-align:2px;background:var(--amber);transform:rotate(45deg);border-radius:2px}
+  .byline a{color:var(--ink);font-weight:800;white-space:nowrap;text-decoration:none;border-bottom:2px solid var(--accent);padding-bottom:1px}
+  .byline a:hover,.byline a:focus-visible{color:var(--accent)}
+  .lede{color:var(--muted);font-size:1.06rem;max-width:34rem;margin:0}
+  .lede strong{color:var(--ink)}
+  .hero-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:22px;padding-top:18px;border-top:1px solid rgba(159,176,198,.18)}
+  @media(min-width:720px){.hero-stats{max-width:560px;gap:34px}}
+  .hero-stat .num{font-family:"IBM Plex Mono",monospace;font-weight:600;font-size:1.55rem;line-height:1;color:var(--ink)}
+  .hero-stat .num.green{color:var(--accent)} .hero-stat .num.amber{color:var(--amber)}
+  .hero-stat .lbl{display:block;color:var(--faint);font-size:.78rem;font-weight:600;margin-top:5px}
+
+  /* ---------- controls ---------- */
+  .controls{border:1px solid var(--line);border-radius:20px;background:rgba(14,24,40,.75);padding:16px;margin-bottom:18px}
+  .searchbox{position:relative}
+  .searchbox svg{position:absolute;left:16px;top:50%;transform:translateY(-50%);width:20px;height:20px;stroke:var(--faint);fill:none;stroke-width:2;stroke-linecap:round}
+  #search{
+    width:100%;min-height:56px;border-radius:16px;border:1px solid var(--line);
+    background:var(--bg2);color:var(--ink);font-size:1.05rem;padding:14px 48px 14px 48px;outline:none;
+  }
+  #search::placeholder{color:var(--faint)}
+  #search:focus{border-color:var(--accent);box-shadow:0 0 0 3px rgba(62,207,122,.22)}
+  #clearSearch{
+    position:absolute;right:8px;top:50%;transform:translateY(-50%);
+    width:40px;height:40px;border:0;border-radius:12px;background:transparent;color:var(--muted);
+    font-size:1.2rem;display:none;align-items:center;justify-content:center;
+  }
+  #clearSearch.show{display:flex}
+
+  .chips{display:flex;flex-wrap:wrap;gap:7px;margin:14px 0 0}
+  .chip{
+    min-height:38px;padding:7px 14px;border-radius:999px;border:1px solid var(--line);
+    background:transparent;color:var(--muted);font-weight:600;font-size:.9rem;
+  }
+  .chip[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#06220f}
+  .count{color:var(--faint);font-size:.9rem;margin:12px 2px 0}
+
+  /* ---------- cards (compact) ---------- */
+  .grid{display:grid;grid-template-columns:1fr;gap:11px}
+  @media(min-width:720px){.grid{grid-template-columns:1fr 1fr}}
+  @media(min-width:1024px){.grid{grid-template-columns:1fr 1fr 1fr}}
+  .card{
+    --cat:var(--accent);
+    text-align:left;width:100%;border:1px solid var(--line);border-radius:16px;
+    background:linear-gradient(180deg,var(--card2),var(--card));
+    color:var(--ink);padding:15px 16px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 14px;align-items:start;
+    transition:border-color .15s ease, transform .15s ease;
+  }
+  .card[data-cat="Passing"]{--cat:var(--amber)}
+  .card[data-cat="Rushing"]{--cat:var(--accent)}
+  .card[data-cat="Receiving"]{--cat:#5ec8e6}
+  .card[data-cat="Defense"]{--cat:#b49ae0}
+  .card[data-cat="Season"]{--cat:#f28c6b}
+  .card[data-cat="Super Bowl"]{--cat:#f2d06b}
+  .card[data-cat="Active"]{--cat:#7ee0b8}
+  .card[data-cat="Teams"]{--cat:#f87171}
+  .card:hover,.card:focus-visible{border-color:var(--cat);transform:translateY(-2px);outline:none}
+  .card .tag{
+    font-family:"IBM Plex Mono",monospace;font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;color:var(--cat);
+    display:flex;align-items:center;gap:7px;margin-bottom:5px;
+  }
+  .card .tag::before{content:"";flex:none;width:7px;height:7px;border-radius:50%;background:var(--cat)}
+  .card h2{font-family:"Libre Franklin",sans-serif;font-size:1.06rem;font-weight:800;line-height:1.28;margin:0 0 5px}
+  .card .answer{
+    color:var(--muted);margin:0;font-size:.92rem;line-height:1.45;
+    display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;
+  }
+  .card .answer strong{color:var(--ink)}
+  .card .statbox{
+    text-align:right;border-left:1px solid rgba(159,176,198,.16);padding-left:14px;min-width:78px;max-width:104px;
+    display:flex;flex-direction:column;align-items:flex-end;gap:4px;
+  }
+  .card .stat{font-family:"IBM Plex Mono",monospace;font-weight:600;font-size:1.42rem;color:var(--cat);line-height:1.05;word-break:break-word}
+  .card .stat small{display:block;font-size:.64rem;letter-spacing:.09em;text-transform:uppercase;color:var(--faint);margin-top:4px;line-height:1.35}
+  .card .go{
+    margin-top:6px;width:30px;height:30px;border-radius:50%;border:1px solid var(--line);
+    display:grid;place-items:center;color:var(--cat);font-weight:700;font-size:.95rem;line-height:1;
+  }
+  .more-wrap{text-align:center;margin-top:22px}
+  #showMore{
+    width:100%;max-width:440px;min-height:54px;border-radius:14px;border:0;
+    background:var(--accent);color:#06220f;font-weight:800;font-size:1rem;padding:14px 22px;
+  }
+  #showMore:hover{filter:brightness(1.07)}
+  .more-note{color:var(--faint);font-size:.88rem;margin:10px 0 0}
+  .empty{border:1px dashed var(--line);border-radius:var(--radius);padding:32px 20px;text-align:center;color:var(--muted)}
+  .empty button{margin-top:14px;min-height:44px;padding:10px 20px;border-radius:12px;border:0;background:var(--accent);color:#06220f;font-weight:700}
+
+  /* ---------- detail ---------- */
+  .hidden{display:none !important}
+  .back{
+    min-height:44px;padding:10px 18px;border-radius:12px;border:1px solid var(--line);
+    background:var(--bg2);color:var(--ink);font-weight:700;margin-bottom:22px;
+  }
+  .detail h2{font-family:"Libre Franklin",sans-serif;font-weight:900;font-size:clamp(1.7rem,5vw,2.6rem);line-height:1.12;margin:6px 0 16px}
+  .callout{
+    border:1px solid var(--accent-dim);background:linear-gradient(180deg,rgba(62,207,122,.13),rgba(62,207,122,.05));
+    border-radius:var(--radius);padding:20px;margin:0 0 24px;font-size:1.08rem;
+  }
+  .callout strong{color:#fff}
+  .callout .big{font-family:"IBM Plex Mono",monospace;color:var(--accent);font-weight:600}
+  table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+  caption{text-align:left;font-weight:700;padding:0 0 10px 4px;color:var(--muted);font-size:.92rem}
+  th,td{padding:13px 14px;text-align:left;vertical-align:middle}
+  thead th{font-family:"IBM Plex Mono",monospace;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--faint);border-bottom:1px solid var(--line)}
+  tbody tr{border-bottom:1px solid rgba(34,52,79,.55)}
+  tbody tr:last-child{border-bottom:0}
+  tbody tr:first-child{background:rgba(62,207,122,.07)}
+  td.rank{font-family:"IBM Plex Mono",monospace;color:var(--faint);width:3.2rem}
+  tr:first-child td.rank{color:var(--amber);font-weight:600}
+  td.player{font-weight:700}
+  td.player .sub{display:block;font-weight:400;color:var(--muted);font-size:.88rem}
+  td.val{font-family:"IBM Plex Mono",monospace;font-weight:600;font-size:1.08rem;text-align:right;white-space:nowrap;width:6.5rem}
+  .barcell{width:34%}
+  .bar{height:8px;border-radius:99px;background:rgba(159,176,198,.16);overflow:hidden}
+  .bar i{display:block;height:100%;border-radius:99px;background:var(--accent)}
+  tr:first-child .bar i{background:var(--amber)}
+  @media(max-width:560px){.barcell{display:none} td.val{width:auto}}
+  .note{color:var(--muted);margin:20px 2px 0;max-width:44rem}
+  .note strong{color:var(--ink)}
+  .source{margin:14px 2px 0;font-size:.92rem;color:var(--faint)}
+  .source a{display:inline-block;padding:6px 0}
+  .pager{display:flex;gap:12px;margin-top:34px}
+  .pager button{
+    flex:1;min-height:56px;border-radius:14px;border:1px solid var(--line);background:var(--bg2);
+    color:var(--ink);font-weight:700;padding:12px 16px;text-align:left;
+  }
+  .pager button small{display:block;color:var(--faint);font-weight:600;font-size:.78rem;text-transform:uppercase;letter-spacing:.1em;margin-bottom:3px}
+  .pager button.next{text-align:right}
+  .pager button:hover{border-color:var(--accent)}
+
+  footer{margin-top:44px;padding-top:22px;border-top:1px solid var(--line);color:var(--faint);font-size:.9rem}
+  footer p{margin:0 0 6px}
+  .footer-brand{font-family:"Libre Franklin",sans-serif;font-weight:900;color:var(--ink);font-size:1rem;margin-bottom:8px}
+  .footer-brand em{font-style:normal;color:var(--accent)}
+  .footer-author{color:var(--muted)}
+  .footer-author a{font-weight:700;text-decoration:none}
+  .footer-author a:hover,.footer-author a:focus-visible{text-decoration:underline}
+  .footer-nav{display:flex;flex-wrap:wrap;gap:12px;margin:20px 0 4px}
+  .footer-nav a{
+    flex:1 1 230px;display:flex;align-items:center;gap:12px;min-height:56px;
+    padding:12px 16px;border-radius:14px;text-decoration:none;color:var(--ink);
+    font-family:"Libre Franklin",sans-serif;font-weight:800;font-size:1rem;line-height:1.2;
+    transition:border-color .15s ease,background .15s ease;
+  }
+  .footer-nav a small{display:block;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;font-weight:600;font-size:.8rem;color:var(--muted);margin-top:2px}
+  .footer-nav a svg{width:22px;height:22px;flex:none}
+  .footer-nav .nav-arrow{margin-left:auto;font-size:1.15rem;color:var(--muted)}
+  .footer-nav a.home-link{border:1px solid rgba(62,207,122,.45);background:linear-gradient(145deg,rgba(29,92,58,.55),rgba(14,24,40,.85))}
+  .footer-nav a.home-link svg{color:var(--accent)}
+  .footer-nav a.home-link:hover,.footer-nav a.home-link:focus-visible{border-color:var(--accent);background:linear-gradient(145deg,rgba(29,92,58,.8),rgba(14,24,40,.9))}
+  .footer-nav a.baseball-link{border:1px solid rgba(94,200,230,.45);background:linear-gradient(145deg,rgba(20,70,95,.55),rgba(14,24,40,.85))}
+  .footer-nav a.baseball-link svg{color:#8fd8f2}
+  .footer-nav a.baseball-link:hover,.footer-nav a.baseball-link:focus-visible{border-color:#5ec8e6;background:linear-gradient(145deg,rgba(20,70,95,.8),rgba(14,24,40,.9))}
+  .footer-nav a.opossum-link{border:1px solid rgba(167,139,250,.45);background:linear-gradient(145deg,rgba(76,55,130,.55),rgba(14,24,40,.85))}
+  .footer-nav a.opossum-link svg{color:#c4b0fb}
+  .footer-nav a.opossum-link:hover,.footer-nav a.opossum-link:focus-visible{border-color:#a78bfa;background:linear-gradient(145deg,rgba(76,55,130,.8),rgba(14,24,40,.9))}
+  .footer-nav a.dalmatian-link{border:1px solid rgba(248,113,113,.45);background:linear-gradient(145deg,rgba(127,29,29,.55),rgba(14,24,40,.85))}
+  .footer-nav a.dalmatian-link svg{color:#fca5a5}
+  .footer-nav a.dalmatian-link:hover,.footer-nav a.dalmatian-link:focus-visible{border-color:#f87171;background:linear-gradient(145deg,rgba(127,29,29,.8),rgba(14,24,40,.9))}
+  .detail-byline{color:var(--faint);font-size:.95rem;font-weight:600;margin:-6px 0 18px}
+  .detail-byline a{color:var(--muted);font-weight:800;text-decoration:none;border-bottom:2px solid var(--accent);padding-bottom:1px}
+  .detail-byline a:hover,.detail-byline a:focus-visible{color:var(--accent)}
+  /* ---------- all-questions index ---------- */
+  .index-box{border:1px solid var(--line);border-radius:20px;background:rgba(14,24,40,.75);padding:6px 18px;margin-top:34px}
+  .index-box summary{cursor:pointer;font-family:"Libre Franklin",sans-serif;font-weight:800;font-size:1.02rem;padding:14px 2px;min-height:44px}
+  .index-box summary span{color:var(--faint);font-weight:600;font-size:.88rem}
+  .index-list{columns:2;column-gap:28px;margin:2px 0 18px;padding-left:20px}
+  @media(max-width:640px){.index-list{columns:1}}
+  .index-list li{margin:0 0 9px;break-inside:avoid}
+  .index-list a{color:var(--muted);text-decoration:none}
+  .index-list a:hover,.index-list a:focus-visible{color:var(--accent);text-decoration:underline}
+  @media(prefers-reduced-motion:reduce){*{transition:none !important;scroll-behavior:auto !important}}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-in">
+    <button class="brand" id="brandBtn" aria-label="NFL Stats Explorer by Mike Svedberg — back to all questions">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 48 48" fill="none"><ellipse cx="24" cy="24" rx="17" ry="10.5" transform="rotate(-35 24 24)" stroke="#eef3fa" stroke-width="2.5"/><path d="M19 29 L29 19" stroke="#3ecf7a" stroke-width="2" stroke-linecap="round"/><path d="M20.5 24.5 L23.5 27.5 M24 21 L27 24" stroke="#f2b544" stroke-width="2" stroke-linecap="round"/></svg>
+      </span>
+      <span>
+        <span class="brand-name">NFL Stats <em>Explorer</em></span>
+        <span class="brand-sub">by Mike Svedberg</span>
+      </span>
+    </button>
+    <span class="topbar-pill" id="topPill">50 questions · 2027</span>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <!-- ======== LIST VIEW ======== -->
+  <section id="listView">
+    <div class="hero">
+      <svg class="hero-art" viewBox="0 0 200 200" fill="none" aria-hidden="true">
+        <path d="M30 0 V200 M70 0 V200 M110 0 V200 M150 0 V200 M190 0 V200" stroke="rgba(238,243,250,.28)" stroke-width="1.6"/>
+        <path d="M50 84 v14 M50 102 v14 M90 84 v14 M90 102 v14 M130 84 v14 M130 102 v14 M170 84 v14 M170 102 v14" stroke="rgba(62,207,122,.55)" stroke-width="2.4" stroke-linecap="round"/>
+        <ellipse cx="110" cy="100" rx="46" ry="28" transform="rotate(-35 110 100)" stroke="rgba(242,181,68,.6)" stroke-width="1.8"/>
+        <path d="M96 114 L124 86" stroke="rgba(242,181,68,.6)" stroke-width="1.8" stroke-linecap="round"/>
+      </svg>
+      <div class="hero-inner">
+        <p class="kicker">One question · One clean answer</p>
+        <h1>NFL Stats<br><span class="accent">Explorer</span></h1>
+        <p class="byline"><span class="byline-mark" aria-hidden="true"></span><span>NFL Stats Explorer by <a href="https://mikesvedberg.com/" rel="author">Mike Svedberg</a></span></p>
+        <p class="lede">The NFL questions people actually type into Google — answered with a simple table, updated for <strong>2027</strong> with stats through the end of the <strong>2025 season</strong> (Super Bowl LX, Feb 8, 2026). <strong>Tap any question</strong> to see the full list.</p>
+        <div class="hero-stats">
+          <span class="hero-stat"><span class="num green" id="heroCount">50</span><span class="lbl">questions answered</span></span>
+          <span class="hero-stat"><span class="num">8</span><span class="lbl">topics, passing to Super Bowls</span></span>
+          <span class="hero-stat"><span class="num amber">2027</span><span class="lbl">through the 2025 season</span></span>
+        </div>
+      </div>
+    </div>
+
+    <div class="controls">
+      <div class="searchbox">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+        <input id="search" type="search" placeholder="Try “sacks”, “Super Bowl”, or “Brady”…" aria-label="Search questions and players" autocomplete="off">
+        <button id="clearSearch" aria-label="Clear search">×</button>
+      </div>
+      <div class="chips" id="chips" role="group" aria-label="Filter by topic"></div>
+      <p class="count" id="count" aria-live="polite"></p>
+    </div>
+
+    <div class="grid" id="grid"></div>
+    <div class="more-wrap hidden" id="moreWrap">
+      <button id="showMore">Show more questions</button>
+      <p class="more-note" id="moreNote"></p>
+    </div>
+    <div class="empty hidden" id="empty">
+      <p style="margin:0">No question matches that yet.</p>
+      <button id="resetBtn">Show all questions</button>
+    </div>
+  </section>
+
+  <!-- ======== DETAIL VIEW ======== -->
+  <section id="detailView" class="detail hidden" aria-live="polite"></section>
+
+  <details class="index-box" id="allQuestions">
+    <summary>All 50 questions <span>— tap to open the full list</span></summary>
+    <ol class="index-list" id="indexList"></ol>
+  </details>
+
+
+  <footer>
+    <p class="footer-brand">NFL Stats <em>Explorer</em> by Mike Svedberg</p>
+    <p class="footer-author">Created by <a href="https://mikesvedberg.com/" rel="author">Mike Svedberg</a> &middot; <a href="https://www.linkedin.com/in/mike-svedberg/" target="_blank" rel="noopener">Mike Svedberg on LinkedIn</a></p>
+    <p>Updated for 2027. Stats run through the end of the 2025 NFL season (Super Bowl LX, Feb 8, 2026) — the last completed season. “Active” means the player played in the 2025 season. Each answer links to its source.</p>
+    <p>&copy; 2027 Mike Svedberg</p>
+    <p>Where record books disagree — pre-1982 sacks, forced-fumble data, how championships are counted — the answer says so instead of hiding it.</p>
+    <nav class="footer-nav" aria-label="More from Mike Svedberg">
+      <a class="home-link" href="https://mikesvedberg.com/">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 10 9-7 9 7v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 22v-8h6v8"/></svg>
+        <span>Mike Svedberg<small>Home &middot; mikesvedberg.com</small></span>
+        <span class="nav-arrow" aria-hidden="true">&rarr;</span>
+      </a>
+      <a class="baseball-link" href="https://mikesvedberg.com/baseball-stats/">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M5.5 5.5c2.5 2 2.5 11 0 13M18.5 5.5c-2.5 2-2.5 11 0 13"/></svg>
+        <span>Baseball Stats Explorer<small>mikesvedberg.com/baseball-stats</small></span>
+        <span class="nav-arrow" aria-hidden="true">&rarr;</span>
+      </a>
+      <a class="opossum-link" href="https://mikesvedberg.com/opossums/">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="5.5" cy="10" r="2.1"/><circle cx="9.5" cy="5.5" r="2.3"/><circle cx="14.5" cy="5.5" r="2.3"/><circle cx="18.5" cy="10" r="2.1"/><path d="M12 11.2c3.2 0 6 2.6 6 5.3 0 1.9-1.4 3-3.4 3-1 0-1.7-.4-2.6-.4s-1.6.4-2.6.4c-2 0-3.4-1.1-3.4-3 0-2.7 2.8-5.3 6-5.3z"/></svg>
+        <span>Opossum Fun FAQ<small>mikesvedberg.com/opossums</small></span>
+        <span class="nav-arrow" aria-hidden="true">&rarr;</span>
+      </a>
+      <a class="dalmatian-link" href="https://mikesvedberg.com/Dalmatians/">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="5.5" cy="10" r="2.1"/><circle cx="9.5" cy="5.5" r="2.3"/><circle cx="14.5" cy="5.5" r="2.3"/><circle cx="18.5" cy="10" r="2.1"/><path d="M12 11.2c3.2 0 6 2.6 6 5.3 0 1.9-1.4 3-3.4 3-1 0-1.7-.4-2.6-.4s-1.6.4-2.6.4c-2 0-3.4-1.1-3.4-3 0-2.7 2.8-5.3 6-5.3z"/></svg>
+        <span>Dalmatians<small>mikesvedberg.com/Dalmatians</small></span>
+        <span class="nav-arrow" aria-hidden="true">&rarr;</span>
+      </a>
+    </nav>
+  </footer>
+</main>
+
+<script>
+var PAGES = [];
+function mk(id,cat,tag,q,short,stat,statLabel,answer,cols,rows,note,sourceName,sourceUrl,invert,sourceName2,sourceUrl2,caption){
+  return {id:id,cat:cat,tag:tag,q:q,short:short,stat:stat,statLabel:statLabel,answer:answer,cols:cols,rows:rows,note:note,sourceName:sourceName,sourceUrl:sourceUrl,invert:!!invert,sourceName2:sourceName2||"",sourceUrl2:sourceUrl2||"",caption:caption||""};
+}
+PAGES.push(
+mk("most-career-passing-yards","Passing","Career · all-time","Who has the most career passing yards?","<strong>Tom Brady</strong> — 89,214, nearly 9,000 ahead of Drew Brees.","89,214","passing yards","<strong>Tom Brady</strong> threw for <span class='big'>89,214 yards</span>, the most in NFL history. Drew Brees is second with 80,358.",["Player","Yards"],[["1","Tom Brady","2000–2022","89,214"],["2","Drew Brees","2001–2020","80,358"],["3","Peyton Manning","1998–2015","71,940"],["4","Brett Favre","1991–2010","71,838"],["5","Aaron Rodgers","2005–2025","66,274"],["6","Matthew Stafford","2009–2025","64,516"],["7","Ben Roethlisberger","2004–2021","64,088"],["8","Philip Rivers","2004–2025","63,984"],["9","Matt Ryan","2008–2022","62,792"],["10","Dan Marino","1983–1999","61,361"]],"<strong>How it is counted:</strong> regular-season passing yards only — playoffs do not count. Totals run through the end of the 2025 season, so Rodgers and Stafford can still add to theirs. Rivers came out of retirement to play for Indianapolis in 2025, which is why his career runs to 2025.","Career passing yards leaders through 2025 (Pro-Football-Reference)","https://www.pro-football-reference.com/leaders/pass_yds_career_2025.htm"),
+mk("most-career-passing-touchdowns","Passing","Career · all-time","Who has the most career passing touchdowns?","<strong>Tom Brady</strong> — 649 touchdown passes.","649","passing TDs","<strong>Tom Brady</strong> threw <span class='big'>649 touchdown passes</span>, the most in NFL history. Drew Brees is second with 571.",["Player","TD passes"],[["1","Tom Brady","2000–2022",649],["2","Drew Brees","2001–2020",571],["3","Peyton Manning","1998–2015",539],["4","Aaron Rodgers","2005–2025",527],["5","Brett Favre","1991–2010",508],["6","Philip Rivers","2004–2025",425],["7","Matthew Stafford","2009–2025",423],["8","Dan Marino","1983–1999",420],["9","Ben Roethlisberger","2004–2021",418],["10","Matt Ryan","2008–2022",381]],"<strong>How it is counted:</strong> regular-season touchdown passes only, through the end of the 2025 season. Stafford threw a league-high 46 in 2025 to jump past Marino and Roethlisberger into seventh. Only five quarterbacks have reached 500.","Most passing touchdowns in NFL history","https://sogsports.com/most-passing-touchdowns-in-nfl-history/"),
+mk("most-career-completions","Passing","Career · all-time","Who has the most career completions?","<strong>Tom Brady</strong> — 7,753 completed passes.","7,753","completions","<strong>Tom Brady</strong> completed <span class='big'>7,753 passes</span>, the most in NFL history. Drew Brees is second with 7,142.",["Player","Completions"],[["1","Tom Brady","2000–2022","7,753"],["2","Drew Brees","2001–2020","7,142"],["3","Brett Favre","1991–2010","6,300"],["4","Peyton Manning","1998–2015","6,125"],["5","Aaron Rodgers","2005–2025","5,696"],["6","Matthew Stafford","2009–2025","5,562"],["7","Matt Ryan","2008–2022","5,551"],["8","Ben Roethlisberger","2004–2021","5,440"],["9","Philip Rivers","2004–2025","5,335"],["10","Dan Marino","1983–1999","4,967"]],"<strong>How it is counted:</strong> regular-season completions through the end of the 2025 season. Stafford passed Matt Ryan for sixth place during 2025. Brady and Brees are the only quarterbacks over 7,000.","Career passing completions leaders","https://en.wikipedia.org/wiki/List_of_NFL_career_passing_completions_leaders"),
+mk("most-career-interceptions-thrown","Passing","Career · all-time","Who has thrown the most career interceptions?","<strong>Brett Favre</strong> — 336, the flip side of his gunslinger career.","336","interceptions","<strong>Brett Favre</strong> threw <span class='big'>336 interceptions</span>, the most in NFL history. George Blanda is a distant second with 277.",["Player","Interceptions"],[["1","Brett Favre","1991–2010",336],["2","George Blanda","1949–1975",277],["3","John Hadl","1962–1977",268],["4","Vinny Testaverde","1987–2007",267],["5","Fran Tarkenton","1961–1978",266],["6","Norm Snead","1961–1976",257],["7","Johnny Unitas","1956–1973",253],["8","Dan Marino","1983–1999",252],["9","Peyton Manning","1998–2015",251],["10","Y.A. Tittle","1948–1964",248]],"<strong>How it is counted:</strong> regular-season interceptions thrown. This is mostly a longevity list — it takes a long career to throw this many. Tittle's total includes his AAFC seasons, which the record books folded in during 2025; some older lists show Jim Hart (247) in tenth place instead.","Career interceptions thrown leaders (Pro-Football-Reference)","https://www.pro-football-reference.com/leaders/pass_int_career.htm"),
+mk("highest-career-passer-rating","Passing","Career · min. 1,500 attempts","Who has the highest career passer rating (minimum 1,500 attempts)?","A dead heat: <strong>Aaron Rodgers</strong> and <strong>Lamar Jackson</strong>, both 102.2.","102.2","passer rating","<strong>Aaron Rodgers</strong> and <strong>Lamar Jackson</strong> share the best career passer rating at <span class='big'>102.2</span> (minimum 1,500 attempts), through the end of the 2025 season.",["Player","Rating"],[["T1","Aaron Rodgers","2005–2025","102.2"],["T1","Lamar Jackson","2018–2025","102.2"],["3","Joe Burrow","2020–2025","101.1"],["4","Patrick Mahomes","2017–2025","100.8"],["5","Russell Wilson","2012–2025","99.3"],["6","Deshaun Watson","2017–2024","98.8"],["7","Drew Brees","2001–2020","98.7"],["8","Dak Prescott","2016–2025","98.3"],["9","Jimmy Garoppolo","2014–2025","97.6"],["10","Tom Brady","2000–2022","97.2"]],"<strong>How it is counted:</strong> passer rating blends completion percentage, yards per attempt, touchdown rate and interception rate into one number; 158.3 is a perfect game. The 1,500-attempt minimum keeps small samples out — Brock Purdy's rating is higher, but he had only 1,353 attempts through 2025, so he does not qualify yet on this list.","Career passer rating leaders","https://en.wikipedia.org/wiki/List_of_NFL_career_passer_rating_leaders"),
+mk("most-rushing-yards-quarterback","Passing","Career · quarterbacks","Who has the most career rushing yards by a quarterback?","<strong>Lamar Jackson</strong> — 6,522, already clear of Michael Vick.","6,522","rushing yards","<strong>Lamar Jackson</strong> has rushed for <span class='big'>6,522 yards</span>, the most by a quarterback in NFL history. Michael Vick is second with 6,109.",["Player","Rush yards"],[["1","Lamar Jackson","2018–2025","6,522"],["2","Michael Vick","2001–2015","6,109"],["3","Cam Newton","2011–2021","5,628"],["4","Russell Wilson","2012–2025","5,568"],["5","Randall Cunningham","1985–2001","4,928"],["6","Josh Allen","2018–2025","4,721"],["7","Steve Young","1985–1999","4,239"],["8","Fran Tarkenton","1961–1978","3,674"],["9","Aaron Rodgers","2005–2025","3,634"],["10","Steve McNair","1995–2007","3,590"]],"<strong>How it is counted:</strong> regular-season rushing yards by players whose position is quarterback, through the end of the 2025 season. Jackson passed Vick in 2024. Jalen Hurts (3,554) sits just outside the top 10 and is closing fast.","Most rushing yards by a quarterback","https://sogsports.com/most-rushing-yards-by-a-quarterback-in-nfl-history/"),
+mk("most-career-rushing-yards","Rushing","Career · all-time","Who has the most career rushing yards?","<strong>Emmitt Smith</strong> — 18,355, ahead of Walter Payton.","18,355","rushing yards","<strong>Emmitt Smith</strong> rushed for <span class='big'>18,355 yards</span>, the most in NFL history. Walter Payton is second with 16,726.",["Player","Rush yards"],[["1","Emmitt Smith","1990–2004","18,355"],["2","Walter Payton","1975–1987","16,726"],["3","Frank Gore","2005–2020","16,000"],["4","Barry Sanders","1989–1998","15,269"],["5","Adrian Peterson","2007–2021","14,918"],["6","Curtis Martin","1995–2005","14,101"],["7","LaDainian Tomlinson","2001–2011","13,684"],["8","Jerome Bettis","1993–2005","13,662"],["9","Eric Dickerson","1983–1993","13,259"],["10","Derrick Henry","2016–2025","13,018"]],"<strong>How it is counted:</strong> regular-season rushing yards through the end of the 2025 season. Henry is the only active player in the top 10 — he ran for 1,595 yards in 2025 to move into tenth place.","Career rushing yards leaders (Pro-Football-Reference)","https://www.pro-football-reference.com/leaders/rush_yds_career.htm"),
+mk("most-career-rushing-touchdowns","Rushing","Career · all-time","Who has the most career rushing touchdowns?","<strong>Emmitt Smith</strong> — 164 rushing scores.","164","rushing TDs","<strong>Emmitt Smith</strong> scored <span class='big'>164 rushing touchdowns</span>, the most in NFL history. LaDainian Tomlinson is second with 145.",["Player","Rush TDs"],[["1","Emmitt Smith","1990–2004",164],["2","LaDainian Tomlinson","2001–2011",145],["3","Marcus Allen","1982–1997",123],["4","Derrick Henry","2016–2025",122],["5","Adrian Peterson","2007–2021",120],["6","Walter Payton","1975–1987",110],["7","Jim Brown","1957–1965",106],["8","John Riggins","1971–1985",104],["T9","Marshall Faulk","1994–2005",100],["T9","Shaun Alexander","2000–2008",100]],"<strong>How it is counted:</strong> regular-season touchdowns scored on running plays, through the end of the 2025 season. Receiving touchdowns do not count here — that is why Jerry Rice's 197 receiving scores are a separate record.","Career rushing touchdowns leaders","https://en.wikipedia.org/wiki/List_of_NFL_career_rushing_touchdowns_leaders"),
+mk("most-career-rushing-attempts","Rushing","Career · all-time","Who has the most career rushing attempts?","<strong>Emmitt Smith</strong> — 4,409 carries.","4,409","carries","<strong>Emmitt Smith</strong> carried the ball <span class='big'>4,409 times</span>, the most in NFL history. Walter Payton is second with 3,838.",["Player","Attempts"],[["1","Emmitt Smith","1990–2004","4,409"],["2","Walter Payton","1975–1987","3,838"],["3","Frank Gore","2005–2020","3,735"],["4","Curtis Martin","1995–2005","3,518"],["5","Jerome Bettis","1993–2005","3,479"],["6","Adrian Peterson","2007–2021","3,230"],["7","LaDainian Tomlinson","2001–2011","3,174"],["8","Barry Sanders","1989–1998","3,062"],["9","Edgerrin James","1999–2009","3,028"],["10","Marcus Allen","1982–1997","3,022"]],"<strong>How it is counted:</strong> regular-season rushing attempts. Smith leads this list, the yardage list and the rushing-touchdown list — the workload record and the production record belong to the same back.","Career rushing attempts leaders (Pro-Football-Reference)","https://www.pro-football-reference.com/leaders/rush_att_career.htm"),
+mk("most-career-yards-from-scrimmage","Rushing","Career · all-time","Who has the most career yards from scrimmage?","<strong>Jerry Rice</strong> — 23,540 rushing plus receiving yards.","23,540","scrimmage yards","<strong>Jerry Rice</strong> gained <span class='big'>23,540 yards from scrimmage</span>, the most in NFL history. Emmitt Smith is second with 21,579.",["Player","Scrimmage yards"],[["1","Jerry Rice","1985–2004","23,540"],["2","Emmitt Smith","1990–2004","21,579"],["3","Walter Payton","1975–1987","21,264"],["4","Frank Gore","2005–2020","19,985"],["5","Marshall Faulk","1994–2005","19,154"],["6","LaDainian Tomlinson","2001–2011","18,456"],["7","Barry Sanders","1989–1998","18,190"],["8","Marcus Allen","1982–1997","17,654"],["9","Larry Fitzgerald","2004–2020","17,566"],["10","Curtis Martin","1995–2005","17,430"]],"<strong>How it is counted:</strong> rushing yards plus receiving yards in the regular season — return yards do not count. Rice's total is 22,895 receiving yards plus 645 rushing yards, which is why a wide receiver tops a list full of running backs.","Career scrimmage yards leaders","https://nfl-records.com/records/scrimmage-yards.html")
+);
+PAGES.push(
+mk("most-career-receptions","Receiving","Career · all-time","Who has the most career receptions?","<strong>Jerry Rice</strong> — 1,549 catches.","1,549","receptions","<strong>Jerry Rice</strong> caught <span class='big'>1,549 passes</span>, the most in NFL history. Larry Fitzgerald is second with 1,432.",["Player","Receptions"],[["1","Jerry Rice","1985–2004","1,549"],["2","Larry Fitzgerald","2004–2020","1,432"],["3","Tony Gonzalez","1997–2013","1,325"],["4","Jason Witten","2003–2020","1,228"],["5","Marvin Harrison","1996–2008","1,102"],["6","Cris Carter","1987–2002","1,101"],["7","Tim Brown","1988–2004","1,094"],["8","Travis Kelce","2013–2025","1,080"],["9","Terrell Owens","1996–2010","1,078"],["10","Anquan Boldin","2003–2016","1,076"]],"<strong>How it is counted:</strong> regular-season catches through the end of the 2025 season. Kelce is the only active player in the top 10, and two of the top four are tight ends.","Career receptions leaders through 2025 (Pro-Football-Reference)","https://www.pro-football-reference.com/leaders/rec_career_2025.htm"),
+mk("most-career-receiving-yards","Receiving","Career · all-time","Who has the most career receiving yards?","<strong>Jerry Rice</strong> — 22,895, over 5,000 clear of second.","22,895","receiving yards","<strong>Jerry Rice</strong> gained <span class='big'>22,895 receiving yards</span>, the most in NFL history. Larry Fitzgerald is second with 17,492.",["Player","Rec. yards"],[["1","Jerry Rice","1985–2004","22,895"],["2","Larry Fitzgerald","2004–2020","17,492"],["3","Terrell Owens","1996–2010","15,934"],["4","Randy Moss","1998–2012","15,292"],["5","Isaac Bruce","1994–2009","15,208"],["6","Tony Gonzalez","1997–2013","15,127"],["7","Tim Brown","1988–2004","14,934"],["8","Steve Smith Sr.","2001–2016","14,731"],["9","Marvin Harrison","1996–2008","14,580"],["10","Reggie Wayne","2001–2014","14,345"]],"<strong>How it is counted:</strong> regular-season receiving yards. Rice's margin over second place — 5,403 yards — is bigger than most receivers' entire careers. No active player is in the top 10; DeAndre Hopkins (13,295) leads the current group.","Career receiving yards leaders (Pro-Football-Reference)","https://www.pro-football-reference.com/leaders/rec_yds_career.htm"),
+mk("most-career-receiving-touchdowns","Receiving","Career · all-time","Who has the most career receiving touchdowns?","<strong>Jerry Rice</strong> — 197 touchdown catches.","197","receiving TDs","<strong>Jerry Rice</strong> caught <span class='big'>197 touchdown passes</span>, the most in NFL history. Randy Moss is second with 156.",["Player","Rec. TDs"],[["1","Jerry Rice","1985–2004",197],["2","Randy Moss","1998–2012",156],["3","Terrell Owens","1996–2010",153],["4","Cris Carter","1987–2002",130],["5","Marvin Harrison","1996–2008",128],["6","Larry Fitzgerald","2004–2020",121],["7","Davante Adams","2014–2025",117],["8","Antonio Gates","2003–2018",116],["9","Tony Gonzalez","1997–2013",111],["10","Mike Evans","2014–2025",108]],"<strong>How it is counted:</strong> regular-season touchdown catches through the end of the 2025 season. Adams and Evans are the active players in the top 10. Rice also scored 10 rushing touchdowns and one on a return, for 208 total — the most touchdowns of any kind.","Career receiving touchdowns leaders","https://en.m.wikipedia.org/wiki/List_of_NFL_career_receiving_touchdowns_leaders"),
+mk("most-receiving-yards-tight-end","Receiving","Career · tight ends","Who has the most career receiving yards by a tight end?","<strong>Tony Gonzalez</strong> — 15,127, with Travis Kelce closing in.","15,127","receiving yards","<strong>Tony Gonzalez</strong> gained <span class='big'>15,127 receiving yards</span>, the most by a tight end in NFL history. Jason Witten is second with 13,046.",["Player","Rec. yards"],[["1","Tony Gonzalez","1997–2013","15,127"],["2","Jason Witten","2003–2020","13,046"],["3","Travis Kelce","2013–2025","13,002"],["4","Antonio Gates","2003–2018","11,841"],["5","Shannon Sharpe","1990–2003","9,961"],["6","Rob Gronkowski","2010–2021","9,286"],["7","Greg Olsen","2007–2020","8,683"],["8","Zach Ertz","2013–2025","8,592"],["9","Jimmy Graham","2010–2023","8,545"],["10","George Kittle","2017–2025","8,008"]],"<strong>How it is counted:</strong> regular-season receiving yards by tight ends, through the end of the 2025 season. Kelce is within 44 yards of Witten for second place. Gonzalez's total would rank sixth among all receivers, not just tight ends.","Most receiving yards by a tight end (StatMuse)","https://www.statmuse.com/nfl/ask/most-yards-tight-ends-in-nfl-history"),
+mk("most-career-sacks","Defense","Career · all-time","Who has the most career sacks?","<strong>Bruce Smith</strong> — 200, two ahead of Reggie White.","200","sacks","<strong>Bruce Smith</strong> recorded <span class='big'>200 sacks</span>, the most in NFL history. Reggie White is second with 198.",["Player","Sacks"],[["1","Bruce Smith","1985–2003","200"],["2","Reggie White","1985–2000","198"],["3","Kevin Greene","1985–1999","160"],["4","Julius Peppers","2002–2018","159.5"],["5","Chris Doleman","1985–1999","150.5"],["6","Michael Strahan","1993–2007","141.5"],["7","Jason Taylor","1997–2011","139.5"],["8","Terrell Suggs","2003–2019","139"],["T9","DeMarcus Ware","2005–2016","138.5"],["T9","Von Miller","2011–2025","138.5"]],"<strong>How it is counted:</strong> sacks became an official stat in 1982, so this list only covers 1982 onward — half-sacks are shared when two players bring the quarterback down together. Researchers credit Deacon Jones with 173.5 sacks before 1982, which would rank third, but those were never official. Miller's nine sacks in 2025 pulled him level with Ware.","Career sacks leaders","https://en.wikipedia.org/wiki/List_of_NFL_career_sacks_leaders"),
+mk("most-career-interceptions","Defense","Career · all-time","Who has the most career interceptions?","<strong>Paul Krause</strong> — 81 picks.","81","interceptions","<strong>Paul Krause</strong> intercepted <span class='big'>81 passes</span>, the most in NFL history. Emlen Tunnell is second with 79.",["Player","Interceptions"],[["1","Paul Krause","1964–1979",81],["2","Emlen Tunnell","1948–1961",79],["3","Rod Woodson","1987–2003",71],["4","Dick “Night Train” Lane","1952–1965",68],["T5","Ken Riley","1969–1983",65],["T5","Charles Woodson","1998–2015",65],["7","Ed Reed","2002–2013",64],["T8","Ronnie Lott","1981–1994",63],["T8","Darren Sharper","1997–2010",63],["T10","Dave Brown","1975–1989",62],["T10","Dick LeBeau","1959–1972",62]],"<strong>How it is counted:</strong> regular-season interceptions. Eleven players are shown because two are tied for tenth. The record has stood since Krause retired in 1979, and no active player has even half his total — Harrison Smith leads current players with 39.","Career interceptions leaders (Pro-Football-Reference)","https://www.pro-football-reference.com/leaders/def_int_career.htm"),
+mk("most-career-forced-fumbles","Defense","Career · all-time","Who has the most career forced fumbles?","<strong>Robert Mathis</strong> — 52 forced fumbles.","52","forced fumbles","<strong>Robert Mathis</strong> forced <span class='big'>52 fumbles</span>, the most in NFL history. Julius Peppers is second with 51.",["Player","Forced fumbles"],[["1","Robert Mathis","2003–2016",52],["2","Julius Peppers","2002–2018",51],["T3","John Abraham","2000–2014",48],["T3","Chris Doleman","1985–1999",48],["T3","Jason Taylor","1997–2011",48],["6","Dwight Freeney","2002–2017",47],["7","Bruce Smith","1985–2003",45],["T8","Rickey Jackson","1981–1995",44],["T8","Derrick Thomas","1989–1999",44],["T8","Charles Tillman","2003–2015",44]],"<strong>How it is counted:</strong> a forced fumble is credited to the defender who knocks the ball loose, whether or not his team recovers it. This uses Pro-Football-Reference's expanded play-by-play data back to 1978, published in 2025 — older lists that start in 1999 show different names, which is why you may see Mathis credited with 47 elsewhere.","Pro-Football-Reference forced-fumble data back to 1978","https://www.sports-reference.com/blog/2025/10/21-new-seasons-of-forced-fumble-data-highlights-new-additions-to-pro-football-reference/"),
+mk("most-career-defensive-touchdowns","Defense","Career · all-time","Who has the most career defensive touchdowns?","Three players tied at <strong>13</strong>: Rod Woodson, Charles Woodson and Darren Sharper.","13","defensive TDs","<strong>Rod Woodson</strong>, <strong>Charles Woodson</strong> and <strong>Darren Sharper</strong> share the record with <span class='big'>13 defensive touchdowns</span> each.",["Player","Def. TDs"],[["T1","Rod Woodson","12 pick-sixes · 1 fumble return",13],["T1","Charles Woodson","11 pick-sixes · 2 fumble returns",13],["T1","Darren Sharper","11 pick-sixes · 2 fumble returns",13],["T4","Aeneas Williams","9 pick-sixes · 3 fumble returns",12],["T4","Ronde Barber","1997–2012",12],["T6","Deion Sanders","1989–2005",10],["T6","Aqib Talib","10 pick-sixes",10],["T6","Ken Houston","9 pick-sixes · 1 fumble return",10],["T6","DeAngelo Hall","5 pick-sixes · 5 fumble returns",10],["T10","Ed Reed","7 pick-sixes · 2 fumble returns",9],["T10","Jason Taylor","3 pick-sixes · 6 fumble returns",9],["T10","Eric Allen","8 pick-sixes · 1 fumble return",9]],"<strong>How it is counted:</strong> regular-season touchdowns scored by the defense — interception returns (pick-sixes) plus fumble returns. Twelve players are shown because three are tied for tenth. Return touchdowns on punts and kickoffs do not count here, which is why Deion Sanders' total is 10 and not higher.","Most defensive touchdowns, career (StatMuse)","https://www.statmuse.com/nfl/ask/most-defensive-touchdowns-plus-fumble-return-tds-career"),
+mk("most-passing-yards-season","Season","Single season","Who threw for the most passing yards in a season?","<strong>Peyton Manning</strong> — 5,477 yards in 2013, one yard ahead of Drew Brees.","5,477","yards · 2013","<strong>Peyton Manning</strong> threw for <span class='big'>5,477 yards</span> for Denver in 2013, the most in a single season. Drew Brees threw for 5,476 in 2011 — one yard less.",["Player","Yards"],[["1","Peyton Manning","Denver Broncos · 2013","5,477"],["2","Drew Brees","New Orleans Saints · 2011","5,476"],["3","Tom Brady","Tampa Bay Buccaneers · 2021","5,316"],["4","Patrick Mahomes","Kansas City Chiefs · 2022","5,250"],["5","Tom Brady","New England Patriots · 2011","5,235"],["6","Drew Brees","New Orleans Saints · 2016","5,208"],["7","Drew Brees","New Orleans Saints · 2012","5,177"],["8","Drew Brees","New Orleans Saints · 2013","5,162"],["9","Ben Roethlisberger","Pittsburgh Steelers · 2018","5,129"],["10","Jameis Winston","Tampa Bay Buccaneers · 2019","5,109"]],"<strong>How it is counted:</strong> regular-season passing yards in one season. Manning set the record in the final game of 2013 and sat out the second half — Brees's 5,476 from two years earlier came within a single yard. Brees owns four of the top eight seasons.","Single-season passing yards leaders (Pro-Football-Reference)","https://www.pro-football-reference.com/leaders/pass_yds_single_season.htm"),
+mk("most-passing-touchdowns-season","Season","Single season","Who threw the most passing touchdowns in a season?","<strong>Peyton Manning</strong> — 55 touchdown passes in 2013.","55","TD passes · 2013","<strong>Peyton Manning</strong> threw <span class='big'>55 touchdown passes</span> for Denver in 2013, the most in a single season.",["Player","TD passes"],[["1","Peyton Manning","Denver Broncos · 2013",55],["T2","Tom Brady","New England Patriots · 2007",50],["T2","Patrick Mahomes","Kansas City Chiefs · 2018",50],["4","Peyton Manning","Indianapolis Colts · 2004",49],["T5","Dan Marino","Miami Dolphins · 1984",48],["T5","Aaron Rodgers","Green Bay Packers · 2020",48],["T7","Drew Brees","New Orleans Saints · 2011",46],["T7","Matthew Stafford","Los Angeles Rams · 2025",46],["9","Aaron Rodgers","Green Bay Packers · 2011",45],["10","Dan Marino","Miami Dolphins · 1986",44]],"<strong>How it is counted:</strong> regular-season touchdown passes in one season, through the end of the 2025 season. Stafford's 46 in 2025 — his MVP season — is the newest entry on the list. Marino's 48 in 1984 stood as the record for 20 years.","Single-season passing touchdowns leaders (Pro-Football-Reference)","https://www.pro-football-reference.com/leaders/pass_td_single_season.htm")
+);
+PAGES.push(
+mk("most-rushing-yards-season","Season","Single season","Who rushed for the most yards in a season?","<strong>Eric Dickerson</strong> — 2,105 yards in 1984.","2,105","yards · 1984","<strong>Eric Dickerson</strong> rushed for <span class='big'>2,105 yards</span> for the Los Angeles Rams in 1984, the most in a single season. Adrian Peterson came within nine yards in 2012.",["Player","Rush yards"],[["1","Eric Dickerson","Los Angeles Rams · 1984","2,105"],["2","Adrian Peterson","Minnesota Vikings · 2012","2,097"],["3","Jamal Lewis","Baltimore Ravens · 2003","2,066"],["4","Barry Sanders","Detroit Lions · 1997","2,053"],["5","Derrick Henry","Tennessee Titans · 2020","2,027"],["6","Terrell Davis","Denver Broncos · 1998","2,008"],["7","Chris Johnson","Tennessee Titans · 2009","2,006"],["8","Saquon Barkley","Philadelphia Eagles · 2024","2,005"],["9","O.J. Simpson","Buffalo Bills · 1973","2,003"],["10","Earl Campbell","Houston Oilers · 1980","1,934"]],"<strong>How it is counted:</strong> regular-season rushing yards in one season. Nine players have reached 2,000 — Simpson did it in a 14-game season in 1973, still the fastest pace ever. Barkley's 2,005 in 2024 is the newest entry.","Single-season rushing yards leaders (Pro-Football-Reference)","https://www.pro-football-reference.com/leaders/rush_yds_single_season.htm"),
+mk("most-rushing-touchdowns-season","Season","Single season","Who rushed for the most touchdowns in a season?","<strong>LaDainian Tomlinson</strong> — 28 rushing scores in 2006.","28","rushing TDs · 2006","<strong>LaDainian Tomlinson</strong> scored <span class='big'>28 rushing touchdowns</span> for San Diego in 2006, the most in a single season.",["Player","Rush TDs"],[["1","LaDainian Tomlinson","San Diego Chargers · 2006",28],["T2","Shaun Alexander","Seattle Seahawks · 2005",27],["T2","Priest Holmes","Kansas City Chiefs · 2003",27],["4","Emmitt Smith","Dallas Cowboys · 1995",25],["5","John Riggins","Washington · 1983",24],["T6","Terry Allen","Washington · 1996",21],["T6","Terrell Davis","Denver Broncos · 1998",21],["T6","Priest Holmes","Kansas City Chiefs · 2002",21],["T6","Emmitt Smith","Dallas Cowboys · 1994",21],["T6","Joe Morris","New York Giants · 1985",21]],"<strong>How it is counted:</strong> regular-season rushing touchdowns in one season. Tomlinson scored 31 total touchdowns in 2006 — 28 rushing and three receiving — which is also the single-season scoring record. Five players are tied at 21 to fill out the top 10.","Single-season rushing touchdowns leaders (Pro-Football-Reference)","https://www.pro-football-reference.com/leaders/rush_td_single_season.htm"),
+mk("most-receptions-season","Season","Single season","Who caught the most passes in a season?","<strong>Michael Thomas</strong> — 149 catches in 2019.","149","catches · 2019","<strong>Michael Thomas</strong> caught <span class='big'>149 passes</span> for New Orleans in 2019, the most in a single season. Cooper Kupp is second with 145 in 2021.",["Player","Receptions"],[["1","Michael Thomas","New Orleans Saints · 2019",149],["2","Cooper Kupp","Los Angeles Rams · 2021",145],["3","Marvin Harrison","Indianapolis Colts · 2002",143],["T4","Antonio Brown","Pittsburgh Steelers · 2015",136],["T4","Julio Jones","Atlanta Falcons · 2015",136],["6","CeeDee Lamb","Dallas Cowboys · 2023",135],["T7","Antonio Brown","Pittsburgh Steelers · 2014",129],["T7","Puka Nacua","Los Angeles Rams · 2025",129],["9","Justin Jefferson","Minnesota Vikings · 2022",128],["T10","Ja'Marr Chase","Cincinnati Bengals · 2024",127],["T10","Stefon Diggs","Buffalo Bills · 2020",127]],"<strong>How it is counted:</strong> regular-season receptions in one season, through the end of the 2025 season. Eleven seasons are shown because two are tied for tenth. Nacua's 129 catches in 2025 is the newest entry.","Single-season receptions leaders (Pro-Football-Reference)","https://www.pro-football-reference.com/leaders/rec_single_season.htm"),
+mk("most-receiving-yards-season","Season","Single season","Who had the most receiving yards in a season?","<strong>Calvin Johnson</strong> — 1,964 yards in 2012.","1,964","yards · 2012","<strong>Calvin Johnson</strong> gained <span class='big'>1,964 receiving yards</span> for Detroit in 2012, the most in a single season. Cooper Kupp came within 17 yards in 2021.",["Player","Rec. yards"],[["1","Calvin Johnson","Detroit Lions · 2012","1,964"],["2","Cooper Kupp","Los Angeles Rams · 2021","1,947"],["3","Julio Jones","Atlanta Falcons · 2015","1,871"],["4","Jerry Rice","San Francisco 49ers · 1995","1,848"],["5","Antonio Brown","Pittsburgh Steelers · 2015","1,834"],["6","Justin Jefferson","Minnesota Vikings · 2022","1,809"],["7","Tyreek Hill","Miami Dolphins · 2023","1,799"],["8","Jaxon Smith-Njigba","Seattle Seahawks · 2025","1,793"],["9","Isaac Bruce","St. Louis Rams · 1995","1,781"],["10","CeeDee Lamb","Dallas Cowboys · 2023","1,749"]],"<strong>How it is counted:</strong> regular-season receiving yards in one season, through the end of the 2025 season. Smith-Njigba led the league with 1,793 in 2025 to take eighth place. Johnson's record has survived the move to a 17-game season.","Most receiving yards in an NFL season","https://sports.betmgm.com/en/blog/nfl/most-receiving-yards-nfl-season-bm06/"),
+mk("most-receiving-touchdowns-season","Season","Single season","Who caught the most receiving touchdowns in a season?","<strong>Randy Moss</strong> — 23 touchdown catches in 2007.","23","receiving TDs · 2007","<strong>Randy Moss</strong> caught <span class='big'>23 touchdown passes</span> for New England in 2007, the most in a single season. Jerry Rice caught 22 in just 12 games in 1987.",["Player","Rec. TDs"],[["1","Randy Moss","New England Patriots · 2007",23],["2","Jerry Rice","San Francisco 49ers · 1987",22],["T3","Davante Adams","Green Bay Packers · 2020",18],["T3","Sterling Sharpe","Green Bay Packers · 1994",18],["T3","Mark Clayton","Miami Dolphins · 1984",18],["T6","Ja'Marr Chase","Cincinnati Bengals · 2024",17],["T6","Rob Gronkowski","New England Patriots · 2011",17],["T6","Randy Moss","Minnesota Vikings · 2003",17],["T6","Randy Moss","Minnesota Vikings · 1998",17],["T6","Cris Carter","Minnesota Vikings · 1995",17],["T6","Carl Pickens","Cincinnati Bengals · 1995",17],["T6","Jerry Rice","San Francisco 49ers · 1989",17],["T6","Bill Groman","Houston Oilers · 1961",17],["T6","Elroy Hirsch","Los Angeles Rams · 1951",17],["T6","Don Hutson","Green Bay Packers · 1942",17]],"<strong>How it is counted:</strong> regular-season touchdown catches in one season. Fifteen seasons are shown because ten players are tied at 17. Rice's 22 in 1987 came in a strike-shortened 12-game season — the best per-game pace on the list by far.","Most receiving touchdowns in a single NFL season","https://www.espn.ph/nfl/story/_/id/46314260/most-receiving-touchdowns-single-nfl-season"),
+mk("most-sacks-season","Season","Single season","Who had the most sacks in a season?","<strong>Myles Garrett</strong> — 23 sacks in 2025, breaking a 24-year-old record.","23","sacks · 2025","<strong>Myles Garrett</strong> recorded <span class='big'>23 sacks</span> for Cleveland in 2025, the most in a single season since sacks became an official stat in 1982.",["Player","Sacks"],[["1","Myles Garrett","Cleveland Browns · 2025","23"],["T2","T.J. Watt","Pittsburgh Steelers · 2021","22.5"],["T2","Michael Strahan","New York Giants · 2001","22.5"],["T4","Mark Gastineau","New York Jets · 1984","22"],["T4","Jared Allen","Minnesota Vikings · 2011","22"],["T4","Justin Houston","Kansas City Chiefs · 2014","22"],["T7","Chris Doleman","Minnesota Vikings · 1989","21"],["T7","Reggie White","Philadelphia Eagles · 1987","21"],["T9","Aaron Donald","Los Angeles Rams · 2018","20.5"],["T9","Lawrence Taylor","New York Giants · 1986","20.5"],["T9","J.J. Watt","Houston Texans · 2012","20.5"],["T9","J.J. Watt","Houston Texans · 2014","20.5"]],"<strong>How it is counted:</strong> regular-season sacks in one season, official since 1982. Twelve seasons are shown because four are tied for ninth. White's 21 came in a 12-game strike season. Before 1982, researchers credit Al Baker with 23 sacks in 1978 — the same total as Garrett, but never official.","Most sacks in a single season","https://sogsports.com/most-sacks-in-a-single-season/"),
+mk("most-interceptions-season","Season","Single season","Who had the most interceptions in a season?","<strong>Dick “Night Train” Lane</strong> — 14 picks as a rookie in 1952.","14","interceptions · 1952","<strong>Dick “Night Train” Lane</strong> intercepted <span class='big'>14 passes</span> as a rookie in 1952, the most in a single season — in only 12 games.",["Player","Interceptions"],[["1","Dick “Night Train” Lane","Los Angeles Rams · 1952",14],["T2","Lester Hayes","Oakland Raiders · 1980",13],["T2","Spec Sanders","New York Yankees (AAFC) · 1950",13],["T2","Dan Sandifer","Washington · 1948",13],["T5","Mike Reinfeldt","Houston Oilers · 1979",12],["T5","Emmitt Thomas","Kansas City Chiefs · 1974",12],["T5","Paul Krause","Washington · 1964",12],["T5","Dainard Paulson","New York Jets · 1964",12],["T5","Fred Glick","Houston Oilers · 1963",12],["T5","Jack Christiansen","Detroit Lions · 1953",12],["T5","Don Doll","Detroit Lions · 1950",12],["T5","Woodley Lewis","Los Angeles Rams · 1950",12],["T5","Bob Nussbaumer","Chicago Cardinals · 1949",12]],"<strong>How it is counted:</strong> regular-season interceptions in one season. Thirteen seasons are shown because nine players are tied at 12. Nobody has reached 13 since Hayes in 1980 — modern quarterbacks simply do not throw into coverage the way they used to. Kevin Byard III led the league with seven in 2025.","Single-season interception leaders (StatMuse)","https://www.statmuse.com/nfl/ask/interception-leaders-single-season"),
+mk("most-points-season","Season","Single season","Who scored the most points in a season?","<strong>LaDainian Tomlinson</strong> — 186 points in 2006.","186","points · 2006","<strong>LaDainian Tomlinson</strong> scored <span class='big'>186 points</span> for San Diego in 2006 — 31 touchdowns — the most in a single season.",["Player","Points"],[["1","LaDainian Tomlinson","San Diego Chargers · 2006 · 31 TDs",186],["2","Paul Hornung","Green Bay Packers · 1960 · 15 TDs, 15 FGs, 41 XPs",176],["3","Jason Myers","Seattle Seahawks · 2025 · 41 FGs, 48 XPs",171],["4","Shaun Alexander","Seattle Seahawks · 2005 · 28 TDs",168],["5","David Akers","San Francisco 49ers · 2011 · 44 FGs, 34 XPs",166],["6","Gary Anderson","Minnesota Vikings · 1998 · 35 FGs, 59 XPs",164],["7","Jeff Wilkins","St. Louis Rams · 2003 · 39 FGs, 46 XPs",163],["8","Priest Holmes","Kansas City Chiefs · 2003 · 27 TDs",162],["9","Mark Moseley","Washington · 1983 · 33 FGs, 62 XPs",161],["T10","Marshall Faulk","St. Louis Rams · 2000 · 26 TDs, 2-point conv.",160],["T10","Ka'imi Fairbairn","Houston Texans · 2025 · 44 FGs, 28 XPs",160]],"<strong>How it is counted:</strong> all regular-season points — touchdowns (6), extra points (1), field goals (3) and two-point conversions (2). Eleven seasons are shown because two are tied for tenth. Hornung's 176 came in a 12-game season while also kicking. Myers' 171 in 2025 is the most ever scored without a touchdown.","NFL players who scored the most points in a single season","https://www.espn.ph/nfl/story/_/id/46151086/nfl-players-scored-most-points-single-season"),
+mk("most-super-bowl-wins-player","Super Bowl","Super Bowl · players","Which player has won the most Super Bowls?","<strong>Tom Brady</strong> — seven rings, two more than anyone else.","7","Super Bowl wins","<strong>Tom Brady</strong> won <span class='big'>7 Super Bowls</span> — six with New England and one with Tampa Bay — the most by any player.",["Player","Wins"],[["1","Tom Brady","Patriots 6 · Buccaneers 1",7],["2","Charles Haley","49ers 2 · Cowboys 3",5],["T3","Joe Montana","49ers · 4 wins in 4 trips",4],["T3","Terry Bradshaw","Steelers · 4 wins in 4 trips",4],["T3","Rob Gronkowski","Patriots 3 · Buccaneers 1",4],["T3","Adam Vinatieri","Patriots 3 · Colts 1",4],["T3","Joe Thuney","Patriots 2 · Chiefs 2",4],["T3","Marv Fleming","Packers 2 · Dolphins 2",4],["T3","Ted Hendricks","Colts 1 · Raiders 3",4],["T3","Rocky Bleier","Steelers · 4 wins",4]],"<strong>How it is counted:</strong> Super Bowl wins as a player, through Super Bowl LX (Feb 8, 2026). Thirty-four players have won four — the eight shown are a sample of that group. Brady alone has more rings than any franchise: New England and Pittsburgh each have six.","Players who have won the most NFL championships","https://en.wikipedia.org/wiki/List_of_players_who_have_won_the_most_NFL_championships"),
+mk("most-super-bowl-mvp-awards","Super Bowl","Super Bowl · MVP","Who has won the most Super Bowl MVP awards?","<strong>Tom Brady</strong> — five Super Bowl MVP awards.","5","MVP awards","<strong>Tom Brady</strong> was named Super Bowl MVP <span class='big'>5 times</span>, the most in history. Joe Montana and Patrick Mahomes have three each.",["Player","MVP awards"],[["1","Tom Brady","Super Bowls XXXVI, XXXVIII, XLIX, LI, LV",5],["T2","Joe Montana","Super Bowls XVI, XIX, XXIV",3],["T2","Patrick Mahomes","Super Bowls LIV, LVII, LVIII",3],["T4","Bart Starr","Super Bowls I, II",2],["T4","Terry Bradshaw","Super Bowls XIII, XIV",2],["T4","Eli Manning","Super Bowls XLII, XLVI",2],["T7","Kenneth Walker III","Super Bowl LX · 2025 season",1],["T7","Jalen Hurts","Super Bowl LIX · 2024 season",1],["T7","Cooper Kupp","Super Bowl LVI · 2021 season",1],["T7","Nick Foles","Super Bowl LII · 2017 season",1]],"<strong>How it is counted:</strong> Super Bowl MVP awards through Super Bowl LX. Only six players have won it more than once; everyone else on the winners list has exactly one — the four shown are recent examples of that large tie.","Super Bowl Most Valuable Player Award","https://en.wikipedia.org/wiki/Super_Bowl_Most_Valuable_Player_Award")
+);
+PAGES.push(
+mk("most-super-bowl-passing-yards","Super Bowl","Super Bowl · career","Who has the most career Super Bowl passing yards?","<strong>Tom Brady</strong> — 3,039 yards across 10 Super Bowls.","3,039","Super Bowl yards","<strong>Tom Brady</strong> threw for <span class='big'>3,039 yards</span> in Super Bowls, by far the most in history. Patrick Mahomes is second with 1,328.",["Player","SB pass yards"],[["1","Tom Brady","10 Super Bowls","3,039"],["2","Patrick Mahomes","5 Super Bowls","1,328"],["3","Kurt Warner","3 Super Bowls","1,156"],["4","Joe Montana","4 Super Bowls","1,142"],["5","John Elway","5 Super Bowls","1,128"],["6","Peyton Manning","4 Super Bowls","1,001"],["7","Terry Bradshaw","4 Super Bowls","932"],["8","Jim Kelly","4 Super Bowls","829"],["9","Roger Staubach","4 Super Bowls","734"],["10","Troy Aikman","3 Super Bowls","689"]],"<strong>How it is counted:</strong> passing yards in Super Bowl games only, added across a career, through Super Bowl LX. Brady played in 10 Super Bowls — twice as many as anyone else on this list — and also holds the single-game record with 505 yards against Philadelphia in Super Bowl LII.","Super Bowl career leaders (Pro-Football-Reference)","https://www.pro-football-reference.com/super-bowl/leaders.htm"),
+mk("most-super-bowl-touchdowns","Super Bowl","Super Bowl · career","Who has the most career Super Bowl touchdowns?","<strong>Jerry Rice</strong> — eight touchdown catches in Super Bowls.","8","Super Bowl TDs","<strong>Jerry Rice</strong> scored <span class='big'>8 touchdowns</span> in Super Bowls — all on catches — the most in history. Rob Gronkowski and Emmitt Smith have five each.",["Player","SB TDs"],[["1","Jerry Rice","8 receiving · 4 Super Bowls",8],["T2","Rob Gronkowski","5 receiving · 5 Super Bowls",5],["T2","Emmitt Smith","5 rushing · 3 Super Bowls",5],["T4","Jalen Hurts","4 rushing · 2 Super Bowls",4],["T4","James White","3 rushing, 1 receiving · 3 Super Bowls",4],["T4","Thurman Thomas","4 rushing · 4 Super Bowls",4],["T4","John Elway","4 rushing · 5 Super Bowls",4],["T8","Deion Branch","3 receiving · 2 Super Bowls",3],["T8","Antonio Freeman","3 receiving · 2 Super Bowls",3],["T8","John Stallworth","3 receiving · 4 Super Bowls",3],["T8","Lynn Swann","3 receiving · 4 Super Bowls",3]],"<strong>How it is counted:</strong> touchdowns scored in Super Bowls — rushing, receiving and returns. Touchdown passes do not count for the thrower, which is why Tom Brady (21 Super Bowl touchdown passes) is not on this list. Fifteen players have scored at least three; eleven are shown.","List of Super Bowl records","https://en.wikipedia.org/wiki/List_of_Super_Bowl_records"),
+mk("most-super-bowl-wins-coach","Super Bowl","Super Bowl · coaches","Which head coach has won the most Super Bowls?","<strong>Bill Belichick</strong> — six wins with New England.","6","Super Bowl wins","<strong>Bill Belichick</strong> won <span class='big'>6 Super Bowls</span> as head coach of the Patriots, the most in history. Chuck Noll won four with Pittsburgh.",["Head coach","Wins"],[["1","Bill Belichick","New England Patriots",6],["2","Chuck Noll","Pittsburgh Steelers",4],["T3","Bill Walsh","San Francisco 49ers",3],["T3","Joe Gibbs","Washington",3],["T3","Andy Reid","Kansas City Chiefs",3],["T6","Vince Lombardi","Green Bay Packers",2],["T6","Tom Landry","Dallas Cowboys",2],["T6","Don Shula","Miami Dolphins",2],["T6","Tom Flores","Oakland / Los Angeles Raiders",2],["T6","Bill Parcells","New York Giants",2],["T6","Jimmy Johnson","Dallas Cowboys",2],["T6","George Seifert","San Francisco 49ers",2],["T6","Mike Shanahan","Denver Broncos",2],["T6","Tom Coughlin","New York Giants",2]],"<strong>How it is counted:</strong> Super Bowl wins as a head coach, through Super Bowl LX. Fourteen coaches are shown because nine are tied at two wins. Belichick also won two Super Bowls as a Giants assistant, for eight rings total. Counting pre-Super Bowl championships, George Halas and Vince Lombardi each won five NFL titles.","Coaches with the most Super Bowl wins","https://www.si.com/nfl/2019/02/03/coach-most-super-bowl-wins-all-time-record-history"),
+mk("most-super-bowl-appearances-team","Super Bowl","Super Bowl · teams","Which team has appeared in the most Super Bowls?","The <strong>New England Patriots</strong> — 12 appearances.","12","appearances","The <strong>New England Patriots</strong> have played in <span class='big'>12 Super Bowls</span>, the most of any team. They are 6–6 in those games.",["Team","Appearances"],[["1","New England Patriots","6 wins · 6 losses",12],["T2","Pittsburgh Steelers","6 wins · 2 losses",8],["T2","Dallas Cowboys","5 wins · 3 losses",8],["T2","San Francisco 49ers","5 wins · 3 losses",8],["T2","Denver Broncos","3 wins · 5 losses",8],["6","Kansas City Chiefs","4 wins · 3 losses",7],["T7","Green Bay Packers","4 wins · 1 loss",5],["T7","Washington","3 wins · 2 losses",5],["T7","Los Angeles Rams","2 wins · 3 losses",5],["T7","Philadelphia Eagles","2 wins · 3 losses",5],["T7","New York Giants","4 wins · 1 loss",5],["T7","Las Vegas Raiders","3 wins · 2 losses",5],["T7","Miami Dolphins","2 wins · 3 losses",5]],"<strong>How it is counted:</strong> Super Bowl appearances through Super Bowl LX, where Seattle beat New England 29–13 for the Patriots' record sixth loss. Thirteen teams are shown because seven are tied at five appearances.","Teams with the most Super Bowl wins and appearances","https://theanalyst.com/articles/teams-with-most-super-bowl-wins-and-appearances"),
+mk("active-most-passing-yards","Active","Active · through 2025","Which active player has the most career passing yards?","<strong>Aaron Rodgers</strong> — 66,274, with Matthew Stafford right behind.","66,274","passing yards","<strong>Aaron Rodgers</strong> leads active players with <span class='big'>66,274 passing yards</span>, through the end of the 2025 season. Matthew Stafford is second with 64,516.",["Player","Yards"],[["1","Aaron Rodgers","2005–2025","66,274"],["2","Matthew Stafford","2009–2025","64,516"],["3","Joe Flacco","2008–2025","48,176"],["4","Russell Wilson","2012–2025","46,966"],["5","Kirk Cousins","2012–2025","44,700"],["6","Andy Dalton","2011–2025","39,793"],["7","Jared Goff","2016–2025","39,622"],["8","Dak Prescott","2016–2025","35,989"],["9","Patrick Mahomes","2017–2025","35,939"],["10","Josh Allen","2018–2025","30,102"]],"<strong>How it is counted:</strong> regular-season career passing yards for players who played in the 2025 season, with totals through the end of that season. Rodgers and Stafford rank fifth and sixth all-time. Baker Mayfield (28,525) is next.","Active career passing yards leaders","https://sogsports.com/most-passing-yards-active-career-leaders/"),
+mk("active-most-passing-touchdowns","Active","Active · through 2025","Which active player has the most career passing touchdowns?","<strong>Aaron Rodgers</strong> — 527 touchdown passes.","527","passing TDs","<strong>Aaron Rodgers</strong> leads active players with <span class='big'>527 touchdown passes</span>, through the end of the 2025 season. Matthew Stafford is second with 423.",["Player","TD passes"],[["1","Aaron Rodgers","2005–2025",527],["2","Matthew Stafford","2009–2025",423],["3","Russell Wilson","2012–2025",353],["4","Kirk Cousins","2012–2025",298],["5","Joe Flacco","2008–2025",272],["6","Patrick Mahomes","2017–2025",267],["7","Jared Goff","2016–2025",256],["8","Andy Dalton","2011–2025",254],["9","Dak Prescott","2016–2025",243],["10","Josh Allen","2018–2025",220]],"<strong>How it is counted:</strong> regular-season career touchdown passes for players who played in the 2025 season, through the end of that season. Rodgers is fourth all-time; Stafford's league-high 46 touchdown passes in 2025 moved him to seventh all-time.","Active passing touchdowns leaders","http://www.footballdb.com/leaders/active-passing-touchdowns"),
+mk("active-most-rushing-yards","Active","Active · through 2025","Which active player has the most career rushing yards?","<strong>Derrick Henry</strong> — 13,018, nearly 4,700 ahead of second.","13,018","rushing yards","<strong>Derrick Henry</strong> leads active players with <span class='big'>13,018 rushing yards</span>, through the end of the 2025 season. Saquon Barkley is second with 8,356.",["Player","Rush yards"],[["1","Derrick Henry","2016–2025","13,018"],["2","Saquon Barkley","2018–2025","8,356"],["3","Josh Jacobs","2019–2025","7,803"],["4","Aaron Jones","2017–2025","7,626"],["5","Jonathan Taylor","2020–2025","7,598"],["6","Christian McCaffrey","2017–2025","7,589"],["7","Alvin Kamara","2017–2025","7,250"],["8","Lamar Jackson","2018–2025","6,522"],["9","David Montgomery","2019–2025","6,115"],["10","James Conner","2017–2025","6,062"]],"<strong>How it is counted:</strong> regular-season career rushing yards for players who played in the 2025 season, through the end of that season. Henry is the only active back in the all-time top 10. Jackson is the only quarterback here — he also holds the quarterback rushing record.","Active career rushing yards leaders","https://sogsports.com/most-rushing-yards-active-career-leaders/"),
+mk("active-most-receiving-yards","Active","Active · through 2025","Which active player has the most career receiving yards?","<strong>DeAndre Hopkins</strong> — 13,295 yards.","13,295","receiving yards","<strong>DeAndre Hopkins</strong> leads active players with <span class='big'>13,295 receiving yards</span>, through the end of the 2025 season. Mike Evans and Travis Kelce are close behind.",["Player","Rec. yards"],[["1","DeAndre Hopkins","2013–2025","13,295"],["2","Mike Evans","2014–2025","13,052"],["3","Travis Kelce","2013–2025","13,002"],["4","Davante Adams","2014–2025","12,633"],["5","Keenan Allen","2013–2025","12,051"],["6","Stefon Diggs","2015–2025","11,504"],["7","Tyreek Hill","2016–2025","11,363"],["8","Brandin Cooks","2014–2025","9,811"],["9","Tyler Lockett","2015–2025","8,885"],["10","Zach Ertz","2013–2025","8,592"]],"<strong>How it is counted:</strong> regular-season career receiving yards for players who played in the 2025 season, through the end of that season. Kelce and Ertz are the tight ends on the list. Justin Jefferson (8,480) is next and gaining ground fastest.","Active career receiving yards leaders","https://sogsports.com/most-receiving-yards-active-career-leaders/"),
+mk("active-most-sacks","Active","Active · through 2025","Which active player has the most career sacks?","<strong>Von Miller</strong> — 138.5 sacks.","138.5","sacks","<strong>Von Miller</strong> leads active players with <span class='big'>138.5 sacks</span>, through the end of the 2025 season. Cameron Jordan is second with 132.",["Player","Sacks"],[["1","Von Miller","2011–2025","138.5"],["2","Cameron Jordan","2011–2025","132"],["3","Myles Garrett","2017–2025","125.5"],["4","Calais Campbell","2008–2025","117"],["5","T.J. Watt","2017–2025","115"],["6","Danielle Hunter","2015–2025","114.5"],["7","Khalil Mack","2014–2025","113"],["8","Cameron Heyward","2011–2025","92"],["9","Chris Jones","2016–2025","87.5"],["10","Trey Hendrickson","2017–2025","81"]],"<strong>How it is counted:</strong> regular-season career sacks for players who played in the 2025 season, through the end of that season. Miller is tied for ninth all-time. Garrett's record 23 sacks in 2025 lifted him to third here. Aaron Donald (111) is not included — he retired after the 2023 season.","Active career sack leaders (StatMuse)","https://www.statmuse.com/nfl/ask/active-career-sack-leaders"),
+mk("active-most-interceptions","Active","Active · through 2025","Which active player has the most career interceptions?","<strong>Harrison Smith</strong> — 39 interceptions.","39","interceptions","<strong>Harrison Smith</strong> leads active players with <span class='big'>39 interceptions</span>, through the end of the 2025 season. Kevin Byard III is second with 36.",["Player","Interceptions"],[["1","Harrison Smith","2012–2025",39],["2","Kevin Byard III","2016–2025",36],["3","Xavien Howard","2016–2025",29],["4","Darius Slay","2013–2025",28],["5","Jessie Bates III","2018–2025",27],["6","Jalen Ramsey","2016–2025",25],["7","Quandre Diggs","2015–2025",24],["T8","Marlon Humphrey","2017–2025",23],["T8","Donte Jackson","2018–2025",23],["T10","Minkah Fitzpatrick","2018–2025",21],["T10","Kenny Moore II","2017–2025",21]],"<strong>How it is counted:</strong> regular-season career interceptions for players who played in the 2025 season, through the end of that season. Eleven players are shown because two are tied for tenth. Byard led the league with seven interceptions in 2025. Howard played four games in 2025 before retiring during the season, so he still counts here.","Active interceptions leaders","http://www.footballdb.com/leaders/active-defense-interceptions")
+);
+PAGES.push(
+mk("most-super-bowl-wins-team","Teams","Teams · Super Bowl","Which team has won the most Super Bowls?","A tie: the <strong>Patriots</strong> and <strong>Steelers</strong>, six each.","6","Super Bowl wins","The <strong>New England Patriots</strong> and <strong>Pittsburgh Steelers</strong> share the record with <span class='big'>6 Super Bowl wins</span> each.",["Team","Wins"],[["T1","New England Patriots","6 wins in 12 trips",6],["T1","Pittsburgh Steelers","6 wins in 8 trips",6],["T3","Dallas Cowboys","5 wins in 8 trips",5],["T3","San Francisco 49ers","5 wins in 8 trips",5],["T5","Kansas City Chiefs","4 wins in 7 trips",4],["T5","Green Bay Packers","4 wins in 5 trips",4],["T5","New York Giants","4 wins in 5 trips",4],["T8","Las Vegas Raiders","3 wins in 5 trips",3],["T8","Washington","3 wins in 5 trips",3],["T8","Denver Broncos","3 wins in 8 trips",3]],"<strong>How it is counted:</strong> Super Bowl wins through Super Bowl LX, where Seattle beat New England 29–13 to claim its second title. Pittsburgh reached six wins first, in 2009; New England matched it in 2019 and has lost its last two trips since.","Super Bowl wins by team","https://nfl-records.com/records/super-bowl-wins.html"),
+mk("most-nfl-championships-team","Teams","Teams · championships","Which team has won the most NFL championships including pre-Super Bowl titles?","The <strong>Green Bay Packers</strong> — 13 championships.","13","championships","The <strong>Green Bay Packers</strong> have won <span class='big'>13 NFL championships</span> — nine before the Super Bowl era plus four Super Bowls — the most of any team.",["Team","Titles"],[["1","Green Bay Packers","9 pre-Super Bowl · 4 Super Bowls",13],["2","Chicago Bears","8 pre-Super Bowl · 1 Super Bowl",9],["3","New York Giants","4 pre-Super Bowl · 4 Super Bowls",8],["T4","New England Patriots","6 Super Bowls",6],["T4","Pittsburgh Steelers","6 Super Bowls",6],["T6","Dallas Cowboys","5 Super Bowls",5],["T6","San Francisco 49ers","5 Super Bowls",5],["T6","Washington","2 pre-Super Bowl · 3 Super Bowls",5],["T6","Philadelphia Eagles","3 pre-Super Bowl · 2 Super Bowls",5],["T10","Kansas City Chiefs","1 AFL title counted · 4 Super Bowls",4],["T10","Cleveland Browns","4 NFL titles, 1950s",4],["T10","Detroit Lions","4 NFL titles, 1930s–50s",4],["T10","Indianapolis Colts","3 pre-Super Bowl · 1 Super Bowl",4],["T10","Los Angeles Rams","2 pre-Super Bowl · 2 Super Bowls",4]],"<strong>How it is counted:</strong> NFL championships from 1920 through Super Bowl LX, including the pre-Super Bowl title games and the years the champion was decided by standings. Fourteen teams are shown because five are tied at four titles. Cleveland also won four AAFC championships in the 1940s — count those and the Browns would have eight.","NFL teams with the most championships","https://www.hiptoro.com/p/top-nfl-teams-with-the-most-championships/"),
+mk("most-points-season-team","Teams","Teams · single season","Which team scored the most points in a season?","The <strong>2013 Denver Broncos</strong> — 606 points.","606","points · 2013","The <strong>2013 Denver Broncos</strong> scored <span class='big'>606 points</span>, the most by a team in a single season. The 2007 Patriots are second with 589.",["Team","Points"],[["1","Denver Broncos","2013 · Peyton Manning's 55-TD season",606],["2","New England Patriots","2007 · 16–0 regular season",589],["3","Kansas City Chiefs","2018 · Patrick Mahomes' 50-TD season",565],["4","Detroit Lions","2024 · 17-game season",564],["5","Green Bay Packers","2011",560],["6","New England Patriots","2012",557],["7","Minnesota Vikings","1998",556],["8","New Orleans Saints","2011",547],["9","Washington","1983",541],["T10","Atlanta Falcons","2016",540],["T10","St. Louis Rams","2000",540]],"<strong>How it is counted:</strong> regular-season points scored by the whole team — offense, defense and special teams. Eleven seasons are shown because two are tied for tenth. The 1950 Rams still hold the per-game record at 38.8 points a game, but they played only 12 games.","Most points scored by a team in a season","https://endzone.news/which-nfl-team-scored-most-points-in-a-season-record-broncos-606-2013"),
+mk("fewest-points-allowed-16-game-season","Teams","Teams · defense","Which team allowed the fewest points in a 16-game season?","The <strong>2000 Baltimore Ravens</strong> — just 165 points all season.","165","points allowed · 2000","The <strong>2000 Baltimore Ravens</strong> allowed <span class='big'>165 points</span> in 16 games — 10.3 a game — the fewest of the 16-game era.",["Team","Points allowed"],[["1","Baltimore Ravens","2000 · Ray Lewis defense",165],["2","Chicago Bears","1986",187],["3","Tennessee Titans","2000",191],["4","Pittsburgh Steelers","1978",195],["5","Tampa Bay Buccaneers","2002",196],["6","Chicago Bears","1985 · “85 Bears”",198],["6","Denver Broncos","1978",198],["8","Baltimore Ravens","2006",201],["9","Chicago Bears","2005",202],["9","New Orleans Saints","1992",202]],"<strong>How it is counted:</strong> regular-season points allowed during the 16-game-schedule era (1978–2020). Shorter early schedules are excluded — some 1920s teams allowed fewer points, but in a very different, low-scoring game. The 2000 Ravens also set the record for fewest rushing yards allowed in a season on their way to winning Super Bowl XXXV.","Fewest points allowed in a 16-game season (StatMuse)","https://www.statmuse.com/nfl/ask/least-points-allowed-in-a-season-since-1967-in-16-games",true),
+mk("most-playoff-wins-team","Teams","Teams · playoffs","Which team has the most playoff wins?","A tie: the <strong>Patriots</strong> and <strong>49ers</strong>, 40 each.","40","playoff wins","The <strong>New England Patriots</strong> and <strong>San Francisco 49ers</strong> share the record with <span class='big'>40 playoff wins</span> each, through the end of the 2025 season.",["Team","Playoff wins"],[["T1","New England Patriots","Including 6 Super Bowl wins",40],["T1","San Francisco 49ers","Including 5 Super Bowl wins",40],["3","Green Bay Packers","",37],["T4","Pittsburgh Steelers","",36],["T4","Dallas Cowboys","",36],["T6","Philadelphia Eagles","",29],["T6","Los Angeles Rams","",29],["8","Kansas City Chiefs","",26],["T9","Las Vegas Raiders","",25],["T9","Washington","",25],["T9","New York Giants","",25]],"<strong>How it is counted:</strong> postseason wins through the 2025 season's playoffs, using the NFL's official record book, which since April 2025 also counts AAFC postseason games — that is what pulls San Francisco level at 40. Databases that count NFL games only list the 49ers at 39. Eleven teams are shown because three are tied at 25.","Most NFL playoff wins by team","https://footipedia.com/Footipedia/most-nfl-playoff-wins-by-team-patriots-49ers-40-post113/"),
+mk("longest-regular-season-winning-streak","Teams","Teams · streaks","What is the longest regular-season winning streak by a team?","The <strong>Indianapolis Colts</strong> — 23 straight regular-season wins.","23","straight wins","The <strong>Indianapolis Colts</strong> won <span class='big'>23 straight regular-season games</span> across 2008 and 2009, the longest regular-season winning streak in NFL history.",["Team","Streak"],[["1","Indianapolis Colts","2008–09 · 9 to end 2008, 14 to open 2009",23],["2","New England Patriots","2006–08",21],["T3","New England Patriots","2003–04",18],["T3","Carolina Panthers","2014–15",18],["T5","Chicago Bears","1933–34",17],["T5","Denver Broncos","2012–13",17],["T7","Chicago Bears","1941–42",16],["T7","Cleveland Browns","1947–48 · AAFC",16],["T7","Miami Dolphins","1971–73",16],["T7","Miami Dolphins","1983–84",16],["T7","Pittsburgh Steelers","2004–05",16]],"<strong>How it is counted:</strong> consecutive regular-season wins, spanning seasons if needed — playoff games do not count either way. Eleven streaks are shown because five are tied at 16. Counting playoffs, the longest overall streak is New England's 21 straight wins in 2003–04, which ended with a Super Bowl title.","Longest NFL winning streaks","https://en.wikipedia.org/wiki/List_of_NFL_longest_winning_streaks"),
+mk("most-career-field-goals","Teams","Kicking · career","Who has made the most career field goals?","<strong>Adam Vinatieri</strong> — 599 field goals.","599","field goals","<strong>Adam Vinatieri</strong> made <span class='big'>599 field goals</span>, the most in NFL history. Morten Andersen is second with 565.",["Player","Field goals"],[["1","Adam Vinatieri","1996–2019",599],["2","Morten Andersen","1982–2007",565],["3","Gary Anderson","1982–2004",538],["4","Jason Hanson","1992–2012",495],["5","John Carney","1988–2010",478],["6","Matt Stover","1990–2009",471],["7","John Kasay","1991–2011",461],["8","Robbie Gould","2005–2022",447],["9","Phil Dawson","1999–2018",441],["10","Nick Folk","2007–2025",431]],"<strong>How it is counted:</strong> regular-season field goals made, through the end of the 2025 season. Folk is the only active kicker in the top 10. Vinatieri also kicked the game-winning field goals in two Super Bowls for New England.","Most career field goals in NFL history","https://en.wikipedia.org/wiki/List_of_most_career_field_goals_in_NFL_history"),
+mk("longest-field-goal","Teams","Kicking · record","What is the longest field goal in NFL history?","<strong>Cam Little</strong> — 68 yards in 2025.","68","yards · 2025","<strong>Cam Little</strong> of the Jacksonville Jaguars kicked a <span class='big'>68-yard field goal</span> at Las Vegas on Nov 2, 2025, the longest in NFL history.",["Player","Distance"],[["1","Cam Little","Jacksonville Jaguars · Nov 2, 2025",68],["2","Cam Little","Jacksonville Jaguars · Jan 4, 2026",67],["3","Justin Tucker","Baltimore Ravens · 2021",66],["T4","Brandon Aubrey","Dallas Cowboys · 2024",65],["T4","Chase McLaughlin","Tampa Bay Buccaneers · 2025",65],["T6","Matt Prater","Denver Broncos · 2013",64],["T6","Brandon Aubrey","Dallas Cowboys · Sep 14, 2025",64],["T8","Tom Dempsey","New Orleans Saints · 1970",63],["T8","Jason Elam","Denver Broncos · 1998",63],["T8","Sebastian Janikowski","Oakland Raiders · 2011",63],["T8","David Akers","San Francisco 49ers · 2012",63],["T8","Graham Gano","Carolina Panthers · 2018",63],["T8","Brett Maher","Dallas Cowboys · 2019",63],["T8","Joey Slye","New England Patriots · 2024",63],["T8","Evan McPherson","Cincinnati Bengals · 2025",63],["T8","Brandon Aubrey","Dallas Cowboys · Dec 4, 2025",63]],"<strong>How it is counted:</strong> regular-season field goals, measured from the line of scrimmage plus 17 yards for the snap and the end zone. Sixteen kicks are shown because nine are tied at 63 yards. Little also made a 70-yarder in the 2025 preseason, but preseason kicks do not count. Dempsey's 63-yarder in 1970 stood alone as the record for 28 years.","Longest field goals in NFL history","https://en.wikipedia.org/wiki/List_of_longest_NFL_field_goals"),
+mk("most-career-games-played","Teams","Career · games","Who has played the most career games?","<strong>Morten Andersen</strong> — 382 games over 25 seasons.","382","games","Kicker <strong>Morten Andersen</strong> played in <span class='big'>382 regular-season games</span>, the most in NFL history. Adam Vinatieri is second with 365.",["Player","Games"],[["1","Morten Andersen","Kicker · 1982–2007",382],["2","Adam Vinatieri","Kicker · 1996–2019",365],["3","Gary Anderson","Kicker · 1982–2004",353],["4","Jeff Feagles","Punter · 1988–2009",352],["5","George Blanda","Quarterback / kicker · 1949–1975",340],["6","Tom Brady","Quarterback · 2000–2022",335],["7","Jason Hanson","Kicker · 1992–2012",327],["8","Phil Dawson","Kicker · 1999–2018",305],["9","Jerry Rice","Wide receiver · 1985–2004",303],["T10","Brett Favre","Quarterback · 1991–2010",302],["T10","John Carney","Kicker · 1988–2010",302]],"<strong>How it is counted:</strong> regular-season games played. Eleven players are shown because two are tied for tenth. Kickers and punters dominate — Brady is the highest non-specialist, and Rice played the most games of any position player who never kicked.","Career games played leaders","https://en.wikipedia.org/wiki/List_of_NFL_career_games_played_leaders"),
+mk("most-career-points","Teams","Scoring · career","Who has scored the most career points?","<strong>Adam Vinatieri</strong> — 2,673 points.","2,673","points","<strong>Adam Vinatieri</strong> scored <span class='big'>2,673 points</span>, the most in NFL history. Morten Andersen is second with 2,544.",["Player","Points"],[["1","Adam Vinatieri","1996–2019","2,673"],["2","Morten Andersen","1982–2007","2,544"],["3","Gary Anderson","1982–2004","2,434"],["4","Jason Hanson","1992–2012","2,150"],["5","John Carney","1988–2010","2,062"],["6","Matt Stover","1990–2009","2,004"],["7","George Blanda","1949–1975","2,002"],["8","Jason Elam","1993–2009","1,983"],["9","John Kasay","1991–2011","1,970"],["10","Robbie Gould","2005–2022","1,961"]],"<strong>How it is counted:</strong> regular-season points from touchdowns, extra points, field goals and two-point conversions. The top 27 scorers in history are all placekickers — Blanda is the exception who also played quarterback. Jerry Rice's 1,256 points are the most by a non-kicker.","Career scoring leaders","https://en.wikipedia.org/wiki/List_of_NFL_career_scoring_leaders")
+);
+
+var CATS = ["All","Passing","Rushing","Receiving","Defense","Season","Super Bowl","Active","Teams"];
+var PAGE_SIZE = 12;
+var state = { cat:"All", query:"", shown:PAGE_SIZE };
+
+var grid = document.getElementById("grid");
+var countEl = document.getElementById("count");
+var emptyEl = document.getElementById("empty");
+var searchEl = document.getElementById("search");
+var clearBtn = document.getElementById("clearSearch");
+var chipsEl = document.getElementById("chips");
+var listView = document.getElementById("listView");
+var detailView = document.getElementById("detailView");
+var moreWrap = document.getElementById("moreWrap");
+var showMoreBtn = document.getElementById("showMore");
+var moreNote = document.getElementById("moreNote");
+
+function esc(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;");}
+function numVal(v){return parseFloat(String(v).replace(/,/g,"")) || 0;}
+
+function matches(p){
+  if(state.cat !== "All" && p.cat !== state.cat) return false;
+  if(!state.query) return true;
+  var hay = (p.q+" "+p.tag+" "+p.cat+" "+p.rows.map(function(r){return r[1];}).join(" ")).toLowerCase();
+  return state.query.toLowerCase().split(/\s+/).every(function(w){return hay.indexOf(w) !== -1;});
+}
+
+function renderChips(){
+  chipsEl.innerHTML = CATS.map(function(c){
+    return '<button class="chip" data-cat="'+c+'" aria-pressed="'+(state.cat===c)+'">'+c+'</button>';
+  }).join("");
+  chipsEl.querySelectorAll(".chip").forEach(function(b){
+    b.addEventListener("click", function(){ state.cat = b.dataset.cat; state.shown = PAGE_SIZE; renderChips(); renderGrid(); });
+  });
+}
+
+function renderGrid(){
+  var list = PAGES.filter(matches);
+  var visible = list.slice(0, state.shown);
+  var remaining = list.length - visible.length;
+  countEl.textContent = remaining > 0
+    ? "Showing " + visible.length + " of " + list.length + " questions"
+    : (list.length === PAGES.length
+        ? "Showing all " + PAGES.length + " questions"
+        : "Showing " + list.length + " of " + PAGES.length + " questions");
+  emptyEl.classList.toggle("hidden", list.length > 0);
+  moreWrap.classList.toggle("hidden", remaining <= 0);
+  if(remaining > 0){
+    var nextBatch = Math.min(PAGE_SIZE, remaining);
+    showMoreBtn.textContent = "Show " + nextBatch + " more question" + (nextBatch === 1 ? "" : "s") + " ↓";
+    moreNote.textContent = remaining + " more below — or search and filter above to jump straight to one.";
+  }
+  grid.innerHTML = visible.map(function(p){
+    return '<button class="card" data-id="'+p.id+'" data-cat="'+esc(p.cat)+'" aria-label="'+esc(p.q)+'">'
+      + '<span><span class="tag">'+esc(p.tag)+'</span>'
+      + '<h2>'+esc(p.q)+'</h2>'
+      + '<p class="answer">'+p.short+'</p></span>'
+      + '<span class="statbox"><span class="stat">'+esc(p.stat)+'<small>'+esc(p.statLabel)+'</small></span>'
+      + '<span class="go" aria-hidden="true">→</span></span></button>';
+  }).join("");
+  grid.querySelectorAll(".card").forEach(function(c){
+    c.addEventListener("click", function(){ location.hash = c.dataset.id; });
+  });
+}
+
+showMoreBtn.addEventListener("click", function(){
+  state.shown += PAGE_SIZE;
+  renderGrid();
+});
+
+function renderDetail(p){
+  var idx = PAGES.indexOf(p);
+  var prev = PAGES[(idx - 1 + PAGES.length) % PAGES.length];
+  var next = PAGES[(idx + 1) % PAGES.length];
+  var max = Math.max.apply(null, p.rows.map(function(r){return numVal(r[3]);}));
+  var min = Math.min.apply(null, p.rows.map(function(r){return numVal(r[3]);}));
+  var rowsHtml = p.rows.map(function(r){
+    var pct = p.invert ? Math.max(4, Math.round(min / numVal(r[3]) * 100))
+                       : (max ? Math.max(4, Math.round(numVal(r[3]) / max * 100)) : 0);
+    return '<tr><td class="rank">'+esc(r[0])+'</td>'
+      + '<td class="player">'+esc(r[1])+(r[2] ? '<span class="sub">'+esc(r[2])+'</span>' : '')+'</td>'
+      + '<td class="barcell"><span class="bar"><i style="width:'+pct+'%"></i></span></td>'
+      + '<td class="val">'+esc(r[3])+'</td></tr>';
+  }).join("");
+
+  detailView.innerHTML =
+    '<button class="back" id="backBtn">← All ' + PAGES.length + ' questions</button>'
+    + '<p class="kicker">'+esc(p.tag)+'</p>'
+    + '<h2 tabindex="-1" id="detailTitle">'+esc(p.q)+'</h2>'
+    + '<p class="detail-byline">NFL Stats Explorer by <a href="https://mikesvedberg.com/" rel="author">Mike Svedberg</a></p>'
+    + '<p class="callout">'+p.answer+'</p>'
+    + '<table><caption>'+esc(p.caption||"The full list")+'</caption><thead><tr><th scope="col">#</th><th scope="col">'+esc(p.cols[0])+'</th><th scope="col" class="barcell" aria-hidden="true"></th><th scope="col" style="text-align:right">'+esc(p.cols[1])+'</th></tr></thead>'
+    + '<tbody>'+rowsHtml+'</tbody></table>'
+    + '<p class="note">'+p.note+'</p>'
+    + '<p class="source">'+(p.sourceUrl2?'Sources: ':'Source: ')+'<a href="'+p.sourceUrl+'" target="_blank" rel="noopener">'+esc(p.sourceName)+' ↗</a>'+(p.sourceUrl2?' · <a href="'+p.sourceUrl2+'" target="_blank" rel="noopener">'+esc(p.sourceName2)+' ↗</a>':'')+'</p>'
+    + '<nav class="pager" aria-label="More questions">'
+    + '<button id="prevBtn"><small>← Previous</small>'+esc(prev.q)+'</button>'
+    + '<button id="nextBtn" class="next"><small>Next →</small>'+esc(next.q)+'</button>'
+    + '</nav>';
+
+  document.getElementById("backBtn").addEventListener("click", function(){
+    history.pushState(null,"",location.pathname+location.search); route();
+  });
+  document.getElementById("prevBtn").addEventListener("click", function(){ location.hash = prev.id; });
+  document.getElementById("nextBtn").addEventListener("click", function(){ location.hash = next.id; });
+}
+
+/* ---------- SEO: per-question title, description, canonical, structured data ---------- */
+var SITE_URL = "https://mikesvedberg.com/nfl-stats/";
+var HOME_TITLE = "NFL Stats Explorer by Mike Svedberg — NFL Records, Leaders & Answers (2027)";
+var HOME_DESC = "NFL Stats Explorer by Mike Svedberg — 50 NFL questions answered simply: passing, rushing, receiving and defensive leaders, single-season records and Super Bowl history. Stats through the end of the 2025 season. Updated for 2027.";
+function stripHtml(s){
+  var d = document.createElement("div"); d.innerHTML = s;
+  return (d.textContent || "").replace(/\s+/g," ").trim();
+}
+function setMeta(sel, val){ var el = document.querySelector(sel); if(el) el.setAttribute("content", val); }
+function updateSEO(p){
+  var title = p ? p.q + " — NFL Stats Explorer by Mike Svedberg" : HOME_TITLE;
+  var desc = p ? (stripHtml(p.answer) + " Full top list, stats through the end of the 2025 season — NFL Stats Explorer by Mike Svedberg.").slice(0, 300) : HOME_DESC;
+  var url = p ? SITE_URL + "#" + p.id : SITE_URL;
+  document.title = title;
+  setMeta('meta[name="description"]', desc);
+  setMeta('#ogTitle', title); setMeta('#twTitle', title);
+  setMeta('#ogDesc', desc); setMeta('#twDesc', desc);
+  setMeta('#ogUrl', url);
+  var can = document.getElementById("canonical");
+  if(can) can.setAttribute("href", url);
+}
+(function injectStructuredData(){
+  var old = document.getElementById("faqJsonLd");
+  if(old) old.remove();
+  var data = {
+    "@context":"https://schema.org",
+    "@type":"FAQPage",
+    "name":"NFL Stats Explorer by Mike Svedberg — 50 NFL questions answered",
+    "author":{"@type":"Person","@id":"https://mikesvedberg.com/#mike-svedberg","name":"Mike Svedberg","url":"https://mikesvedberg.com/","sameAs":["https://mikesvedberg.com/","https://www.linkedin.com/in/mike-svedberg/"]},
+    "url":SITE_URL,
+    "mainEntity": PAGES.map(function(p){
+      return {"@type":"Question","name":p.q,
+        "url":SITE_URL + "#" + p.id,
+        "acceptedAnswer":{"@type":"Answer","text":stripHtml(p.answer)}};
+    })
+  };
+  var s = document.createElement("script");
+  s.type = "application/ld+json"; s.id = "faqJsonLd";
+  s.textContent = JSON.stringify(data);
+  document.head.appendChild(s);
+})();
+
+/* ---------- all-questions index (internal links) ---------- */
+document.getElementById("indexList").innerHTML = PAGES.map(function(p){
+  return '<li><a href="#'+p.id+'">'+esc(p.q)+'</a></li>';
+}).join("");
+
+
+function route(){
+  var id = location.hash.replace(/^#/,"");
+  var page = null;
+  for(var i=0;i<PAGES.length;i++){ if(PAGES[i].id === id) page = PAGES[i]; }
+  if(page){
+    listView.classList.add("hidden");
+    detailView.classList.remove("hidden");
+    renderDetail(page);
+    updateSEO(page);
+    window.scrollTo(0,0);
+    var t = document.getElementById("detailTitle");
+    if(t) t.focus({preventScroll:true});
+  }else{
+    detailView.classList.add("hidden");
+    listView.classList.remove("hidden");
+    updateSEO(null);
+  }
+}
+
+searchEl.addEventListener("input", function(){
+  state.query = searchEl.value.trim();
+  state.shown = PAGE_SIZE;
+  clearBtn.classList.toggle("show", !!state.query);
+  renderGrid();
+});
+clearBtn.addEventListener("click", function(){
+  searchEl.value = ""; state.query = ""; state.shown = PAGE_SIZE;
+  clearBtn.classList.remove("show"); renderGrid(); searchEl.focus();
+});
+document.getElementById("resetBtn").addEventListener("click", function(){
+  searchEl.value = ""; state.query = ""; state.cat = "All"; state.shown = PAGE_SIZE;
+  clearBtn.classList.remove("show"); renderChips(); renderGrid();
+});
+document.getElementById("brandBtn").addEventListener("click", function(){
+  if(location.hash){
+    history.pushState(null,"",location.pathname+location.search); route();
+  }
+  window.scrollTo({top:0, behavior:"smooth"});
+});
+
+document.getElementById("heroCount").textContent = PAGES.length;
+document.getElementById("topPill").textContent = PAGES.length + " questions · 2027";
+document.getElementById("resetBtn").textContent = "Show all " + PAGES.length + " questions";
+window.addEventListener("hashchange", route);
+renderChips();
+renderGrid();
+route();
+</script>
+</body>
+</html>
